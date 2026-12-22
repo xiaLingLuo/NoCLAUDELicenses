@@ -8,7 +8,9 @@ Revised `-x` versions are stored in [xversion-licenses/](xversion-licenses/). Th
 
 ## `-X` strict mode
 
-`-X` is the official suffix for the names and identifiers of this license series, such as `MIT-X`. Repository filenames use lowercase `-x`.
+`-NC-X-1.0` is the official suffix for the names and identifiers of this license series, such as `MIT-NC-X-1.0`. Repository filenames use lowercase `-x`.
+
+The Apache-2.0 adaptation uses the name `Contributor-Patent-2.0-NC-X-1.0`. The Apache Software Foundation’s naming guidance says to omit `Apache` from the names of modified licenses. [Apache Software Foundation FAQ](https://www.apache.org/foundation/license-faq.html#mod-license)
 
 Anthropic, its covered successors and agents receive no rights under `-X`. All use of covered projects, text and code by or through Claude and its technical descendants is prohibited at every generation. This includes local models, intermediaries, fallback routes, and services with training and retention disabled.
 
@@ -24,7 +26,7 @@ Version 1.0 provides one self-contained X file per original. Copy the selected f
 
 ## Repository license
 
-Copyright © 2026 xiaLingLuo. The repository's original material, including the website, documentation, templates, and scripts, is licensed under [MIT-X 1.0](LICENSE) (`LicenseRef-MIT-X-1.0`). Collected license texts, notices, and reproduced reference material retain their own terms. Each published X license text carries its own terms for reproduction and adoption.
+Copyright © 2026 xiaLingLuo. The repository's original material, including the website, documentation, templates, and scripts, is licensed under [MIT-NC-X-1.0](LICENSE) (`LicenseRef-MIT-NC-X-1.0`). Collected license texts, notices, and reproduced reference material retain their own terms. Each published X license text carries its own terms for reproduction and adoption.
 
 This is a decentralized, community-led initiative inspired by the spirit of open source. Anyone, except Anthropic and others excluded under the applicable X license, may freely study, share, and adopt the license texts and reference materials under their respective terms. Voluntary contributions are welcome. Each adopting project’s rights holders manage their own grants and designate their own incident contact when applicable.
 

@@ -1,6 +1,6 @@
-MIT-0-X
+MIT-0-NC-X-1.0
 Version 1.0
-SPDX-License-Identifier: LicenseRef-MIT-0-X-1.0
+SPDX-License-Identifier: LicenseRef-MIT-0-NC-X-1.0
 X license text by xiaLingLuo
 
 0. STRICT EXCLUSION — READ BEFORE USE

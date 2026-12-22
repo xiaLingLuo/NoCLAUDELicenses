@@ -1,6 +1,6 @@
-BSD-2-Clause-Patent-X
+BSD-2-Clause-Patent-NC-X-1.0
 Version 1.0
-SPDX-License-Identifier: LicenseRef-BSD-2-Clause-Patent-X-1.0
+SPDX-License-Identifier: LicenseRef-BSD-2-Clause-Patent-NC-X-1.0
 X license text by xiaLingLuo
 
 0. STRICT EXCLUSION — READ BEFORE USE

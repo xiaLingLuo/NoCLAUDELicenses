@@ -1,6 +1,6 @@
-Standard-Package-2.0-X
+Artistic-2.0-NC-X-1.0
 Version 1.0
-SPDX-License-Identifier: LicenseRef-Standard-Package-2.0-X-1.0
+SPDX-License-Identifier: LicenseRef-Artistic-2.0-NC-X-1.0
 X license text by xiaLingLuo
 
 0. STRICT EXCLUSION — READ BEFORE USE

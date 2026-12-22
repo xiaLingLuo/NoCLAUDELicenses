@@ -1,6 +1,6 @@
-MS-PL-X
+MS-PL-NC-X-1.0
 Version 1.0
-SPDX-License-Identifier: LicenseRef-MS-PL-X-1.0
+SPDX-License-Identifier: LicenseRef-MS-PL-NC-X-1.0
 X license text by xiaLingLuo
 
 0. STRICT EXCLUSION — READ BEFORE USE

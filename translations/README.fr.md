@@ -8,7 +8,9 @@ Les versions portant le suffixe `-x` se trouvent dans [xversion-licenses/](../xv
 
 ## Mode strict `-X`
 
-`-X` est le suffixe officiel des noms et des identifiants de cette série de licences, par exemple `MIT-X`. Les noms de fichiers du dépôt utilisent la forme minuscule `-x`.
+`-NC-X-1.0` est le suffixe officiel des noms et des identifiants de cette série de licences, par exemple `MIT-NC-X-1.0`. Les noms de fichiers du dépôt utilisent la forme minuscule `-x`.
+
+L’adaptation d’Apache-2.0 porte le nom `Contributor-Patent-2.0-NC-X-1.0`. Les règles de nommage de l’Apache Software Foundation demandent d’omettre `Apache` dans le nom des licences modifiées. [Apache Software Foundation FAQ](https://www.apache.org/foundation/license-faq.html#mod-license)
 
 Les licences `-X` excluent d’emblée Anthropic, ses successeurs et ses mandataires visés par les clauses. Toute utilisation directe ou indirecte des projets, textes et codes couverts par Claude ou par ses dérivés techniques est interdite, quelle que soit la génération. Cela inclut les modèles locaux, les intermédiaires, les voies de secours et les services dont l’entraînement et la conservation des données sont désactivés.
 
@@ -24,6 +26,6 @@ Le dossier [`original-licenses/`](../original-licenses/) contient les textes int
 
 ## Licence du dépôt
 
-Copyright © 2026 xiaLingLuo. Les contenus originaux du dépôt, dont le site, la documentation, les modèles et les scripts, sont sous licence [MIT-X 1.0](../LICENSE) (`LicenseRef-MIT-X-1.0`). Les licences collectées, les notices et les textes reproduits à titre de référence conservent leurs propres conditions. La reproduction et l’adoption des textes X publiés suivent leurs conditions respectives.
+Copyright © 2026 xiaLingLuo. Les contenus originaux du dépôt, dont le site, la documentation, les modèles et les scripts, sont sous licence [MIT-NC-X-1.0](../LICENSE) (`LicenseRef-MIT-NC-X-1.0`). Les licences collectées, les notices et les textes reproduits à titre de référence conservent leurs propres conditions. La reproduction et l’adoption des textes X publiés suivent leurs conditions respectives.
 
 Ce projet communautaire décentralisé s’inspire de l’esprit de l’open source. Chacun, à l’exception d’Anthropic et des autres parties exclues par la licence X applicable, peut librement consulter, partager et utiliser les licences et documents de référence selon leurs conditions respectives. Les titulaires des droits de chaque projet gèrent leurs propres autorisations et désignent, s’il y a lieu, le contact du projet pour les incidents.

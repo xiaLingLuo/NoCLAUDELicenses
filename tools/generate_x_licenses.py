@@ -15,35 +15,8 @@ BASE_COMMIT = "3d4e86c4fc8757b11fa65d7172726f645c66c429"
 # Case-insensitively sorted filenames and LF text separated by NULs at BASE_COMMIT.
 BASE_DIGEST = "eda2e5a9de94143b6937becfcd6cfc0fc6ed7782b637bfe4dcc6b56009bfa808"
 
-# Source filenames identify the correspondence even when the new name
-# avoids an upstream steward's branding or implies a different legal effect.
-NAMES = {
-    "AFL-3.0": "Academic-Permissive-3.0-X",
-    "AGPL-3.0-only": "Network-Copyleft-3.0-X",
-    "Apache-2.0": "Contributor-Patent-2.0-X",
-    "Artistic-2.0": "Standard-Package-2.0-X",
-    "CC-BY-4.0": "Attribution-4.0-X",
-    "CC-BY-SA-4.0": "Attribution-ShareAlike-4.0-X",
-    "CC0-1.0": "Rights-Retained-Zero-1.0-X",
-    "CECILL-2.1": "Software-Reciprocity-2.1-X",
-    "CERN-OHL-P-2.0": "Hardware-Permissive-2.0-X",
-    "CERN-OHL-S-2.0": "Hardware-Strong-2.0-X",
-    "CERN-OHL-W-2.0": "Hardware-Weak-2.0-X",
-    "EPL-1.0": "Contributor-Reciprocity-1.0-X",
-    "EPL-2.0": "Contributor-Reciprocity-2.0-X",
-    "EUPL-1.1": "Communication-Copyleft-1.1-X",
-    "EUPL-1.2": "Communication-Copyleft-1.2-X",
-    "GFDL-1.3-only": "Document-Copyleft-1.3-X",
-    "GPL-2.0-only": "Software-Copyleft-2.0-X",
-    "GPL-3.0-only": "Software-Copyleft-3.0-X",
-    "LGPL-2.1-only": "Library-Copyleft-2.1-X",
-    "LGPL-3.0-only": "Library-Copyleft-3.0-X",
-    "MPL-2.0": "File-Copyleft-2.0-X",
-    "OFL-1.1": "Font-Reciprocity-1.1-X",
-    "OSL-3.0": "Reciprocal-Deployment-3.0-X",
-    "PostgreSQL": "Database-Software-X",
-    "Unlicense": "Rights-Retained-Software-X",
-}
+# The Apache Software Foundation excludes its name from modified license titles.
+NAMES = {"Apache-2.0": "Contributor-Patent-2.0"}
 
 # These schedules give the full ordinary grant directly, avoiding conflicting
 # dedications, named third-party licensors and template copyright fields.
@@ -465,11 +438,11 @@ VARIANTS = {
 }
 
 def name_for(base_id):
-    return NAMES.get(base_id, f"{base_id}-X")
+    return f"{NAMES.get(base_id, base_id)}-NC-X-{VERSION}"
 
 
 def identifier(base_id):
-    return f"LicenseRef-{name_for(base_id)}-{VERSION}"
+    return f"LicenseRef-{name_for(base_id)}"
 
 
 def read_bases():
@@ -528,7 +501,8 @@ def catalog(base_ids):
     intro = """# X licenses 1.0
 
 Each row pairs a standard reference with a custom license. The X file is
-self-contained. Its name ends in `-X` and its file in `-x.txt`.
+self-contained. Formal names end in `-NC-X-1.0` and files in `-x.txt`.
+The Apache-2.0 adaptation uses the title Contributor-Patent-2.0-NC-X-1.0.
 
 ## Adopt one license
 
@@ -547,13 +521,13 @@ self-contained. Its name ends in `-X` and its file in `-x.txt`.
    locations or maintainer details. Verify the rights of all contributors
    and any separate grants required by your hosting platform.
 
-Example for a project whose owner chooses MIT-X, with fields to replace
+Example for a project whose owner chooses MIT-NC-X-1.0, with fields to replace
 
 ```text
 Copyright (c) <year> <rights holder>
 Scope: <project and covered paths>, except <separately licensed material>
-Licensed under MIT-X 1.0. The complete terms are in LICENSE.
-SPDX-License-Identifier: LicenseRef-MIT-X-1.0
+Licensed under MIT-NC-X-1.0. The complete terms are in LICENSE.
+SPDX-License-Identifier: LicenseRef-MIT-NC-X-1.0
 No Anthropic or Claude use, including downstream systems at any depth.
 Check AI routes before use. Submission to an excluded destination
 terminates the affected grant immediately.

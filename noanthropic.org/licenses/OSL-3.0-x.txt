@@ -1,6 +1,6 @@
-Reciprocal-Deployment-3.0-X
+OSL-3.0-NC-X-1.0
 Version 1.0
-SPDX-License-Identifier: LicenseRef-Reciprocal-Deployment-3.0-X-1.0
+SPDX-License-Identifier: LicenseRef-OSL-3.0-NC-X-1.0
 X license text by xiaLingLuo
 
 0. STRICT EXCLUSION — READ BEFORE USE

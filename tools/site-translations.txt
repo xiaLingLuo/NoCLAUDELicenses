@@ -60,5 +60,5 @@ Original license references|标准许可证原版|標準授權條款原版|Ис�
 Standard texts without No Claude clauses, for comparison|不含 No Claude 条款的标准文本，仅供对照|不含 No Claude 條款的標準文字，僅供對照|Стандартные тексты без условий No Claude, для сравнения|Textes standard sans clause No Claude, pour comparaison|Standardtexte ohne No-Claude-Klauseln zum Vergleich|No Claude 条項を含まない比較用の標準文書
 Collected No Claude license|收录的 No Claude 许可证|收錄的 No Claude 授權條款|Лицензия No Claude из коллекции|Licence No Claude de la collection|No-Claude-Lizenz aus der Sammlung|収録した No Claude ライセンス
 Maintained by|维护者|維護者|Поддержка проекта|Projet maintenu par|Gepflegt von|管理者
-Site license · MIT-X 1.0|网站授权 · MIT-X 1.0|網站授權 · MIT-X 1.0|Лицензия сайта · MIT-X 1.0|Licence du site · MIT-X 1.0|Website-Lizenz · MIT-X 1.0|サイトのライセンス · MIT-X 1.0
+Site license · MIT-NC-X-1.0|网站授权 · MIT-NC-X-1.0|網站授權 · MIT-NC-X-1.0|Лицензия сайта · MIT-NC-X-1.0|Licence du site · MIT-NC-X-1.0|Website-Lizenz · MIT-NC-X-1.0|サイトのライセンス · MIT-NC-X-1.0
 Back to top|返回顶部|回到頂端|Наверх|Haut de page|Nach oben|ページ上部へ

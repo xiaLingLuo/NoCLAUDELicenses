@@ -1,7 +1,8 @@
 # X licenses 1.0
 
 Each row pairs a standard reference with a custom license. The X file is
-self-contained. Its name ends in `-X` and its file in `-x.txt`.
+self-contained. Formal names end in `-NC-X-1.0` and files in `-x.txt`.
+The Apache-2.0 adaptation uses the title Contributor-Patent-2.0-NC-X-1.0.
 
 ## Adopt one license
 
@@ -20,13 +21,13 @@ self-contained. Its name ends in `-X` and its file in `-x.txt`.
    locations or maintainer details. Verify the rights of all contributors
    and any separate grants required by your hosting platform.
 
-Example for a project whose owner chooses MIT-X, with fields to replace
+Example for a project whose owner chooses MIT-NC-X-1.0, with fields to replace
 
 ```text
 Copyright (c) <year> <rights holder>
 Scope: <project and covered paths>, except <separately licensed material>
-Licensed under MIT-X 1.0. The complete terms are in LICENSE.
-SPDX-License-Identifier: LicenseRef-MIT-X-1.0
+Licensed under MIT-NC-X-1.0. The complete terms are in LICENSE.
+SPDX-License-Identifier: LicenseRef-MIT-NC-X-1.0
 No Anthropic or Claude use, including downstream systems at any depth.
 Check AI routes before use. Submission to an excluded destination
 terminates the affected grant immediately.
@@ -76,50 +77,50 @@ support deployment on infrastructure you control.
 
 | Original reference | X license 1.0 | Custom identifier |
 | --- | --- | --- |
-| [0BSD](../original-licenses/0BSD.txt) | [0BSD-X](0BSD-x.txt) | `LicenseRef-0BSD-X-1.0` |
-| [AFL-3.0](../original-licenses/AFL-3.0.txt) | [Academic-Permissive-3.0-X](AFL-3.0-x.txt) | `LicenseRef-Academic-Permissive-3.0-X-1.0` |
-| [AGPL-3.0-only](../original-licenses/AGPL-3.0-only.txt) | [Network-Copyleft-3.0-X](AGPL-3.0-only-x.txt) | `LicenseRef-Network-Copyleft-3.0-X-1.0` |
-| [Apache-2.0](../original-licenses/Apache-2.0.txt) | [Contributor-Patent-2.0-X](Apache-2.0-x.txt) | `LicenseRef-Contributor-Patent-2.0-X-1.0` |
-| [Artistic-2.0](../original-licenses/Artistic-2.0.txt) | [Standard-Package-2.0-X](Artistic-2.0-x.txt) | `LicenseRef-Standard-Package-2.0-X-1.0` |
-| [BlueOak-1.0.0](../original-licenses/BlueOak-1.0.0.txt) | [BlueOak-1.0.0-X](BlueOak-1.0.0-x.txt) | `LicenseRef-BlueOak-1.0.0-X-1.0` |
-| [BSD-2-Clause](../original-licenses/BSD-2-Clause.txt) | [BSD-2-Clause-X](BSD-2-Clause-x.txt) | `LicenseRef-BSD-2-Clause-X-1.0` |
-| [BSD-2-Clause-Patent](../original-licenses/BSD-2-Clause-Patent.txt) | [BSD-2-Clause-Patent-X](BSD-2-Clause-Patent-x.txt) | `LicenseRef-BSD-2-Clause-Patent-X-1.0` |
-| [BSD-3-Clause](../original-licenses/BSD-3-Clause.txt) | [BSD-3-Clause-X](BSD-3-Clause-x.txt) | `LicenseRef-BSD-3-Clause-X-1.0` |
-| [BSD-3-Clause-Clear](../original-licenses/BSD-3-Clause-Clear.txt) | [BSD-3-Clause-Clear-X](BSD-3-Clause-Clear-x.txt) | `LicenseRef-BSD-3-Clause-Clear-X-1.0` |
-| [BSD-4-Clause](../original-licenses/BSD-4-Clause.txt) | [BSD-4-Clause-X](BSD-4-Clause-x.txt) | `LicenseRef-BSD-4-Clause-X-1.0` |
-| [BSL-1.0](../original-licenses/BSL-1.0.txt) | [BSL-1.0-X](BSL-1.0-x.txt) | `LicenseRef-BSL-1.0-X-1.0` |
-| [CC-BY-4.0](../original-licenses/CC-BY-4.0.txt) | [Attribution-4.0-X](CC-BY-4.0-x.txt) | `LicenseRef-Attribution-4.0-X-1.0` |
-| [CC-BY-SA-4.0](../original-licenses/CC-BY-SA-4.0.txt) | [Attribution-ShareAlike-4.0-X](CC-BY-SA-4.0-x.txt) | `LicenseRef-Attribution-ShareAlike-4.0-X-1.0` |
-| [CC0-1.0](../original-licenses/CC0-1.0.txt) | [Rights-Retained-Zero-1.0-X](CC0-1.0-x.txt) | `LicenseRef-Rights-Retained-Zero-1.0-X-1.0` |
-| [CECILL-2.1](../original-licenses/CECILL-2.1.txt) | [Software-Reciprocity-2.1-X](CECILL-2.1-x.txt) | `LicenseRef-Software-Reciprocity-2.1-X-1.0` |
-| [CERN-OHL-P-2.0](../original-licenses/CERN-OHL-P-2.0.txt) | [Hardware-Permissive-2.0-X](CERN-OHL-P-2.0-x.txt) | `LicenseRef-Hardware-Permissive-2.0-X-1.0` |
-| [CERN-OHL-S-2.0](../original-licenses/CERN-OHL-S-2.0.txt) | [Hardware-Strong-2.0-X](CERN-OHL-S-2.0-x.txt) | `LicenseRef-Hardware-Strong-2.0-X-1.0` |
-| [CERN-OHL-W-2.0](../original-licenses/CERN-OHL-W-2.0.txt) | [Hardware-Weak-2.0-X](CERN-OHL-W-2.0-x.txt) | `LicenseRef-Hardware-Weak-2.0-X-1.0` |
-| [ECL-2.0](../original-licenses/ECL-2.0.txt) | [ECL-2.0-X](ECL-2.0-x.txt) | `LicenseRef-ECL-2.0-X-1.0` |
-| [EPL-1.0](../original-licenses/EPL-1.0.txt) | [Contributor-Reciprocity-1.0-X](EPL-1.0-x.txt) | `LicenseRef-Contributor-Reciprocity-1.0-X-1.0` |
-| [EPL-2.0](../original-licenses/EPL-2.0.txt) | [Contributor-Reciprocity-2.0-X](EPL-2.0-x.txt) | `LicenseRef-Contributor-Reciprocity-2.0-X-1.0` |
-| [EUPL-1.1](../original-licenses/EUPL-1.1.txt) | [Communication-Copyleft-1.1-X](EUPL-1.1-x.txt) | `LicenseRef-Communication-Copyleft-1.1-X-1.0` |
-| [EUPL-1.2](../original-licenses/EUPL-1.2.txt) | [Communication-Copyleft-1.2-X](EUPL-1.2-x.txt) | `LicenseRef-Communication-Copyleft-1.2-X-1.0` |
-| [GFDL-1.3-only](../original-licenses/GFDL-1.3-only.txt) | [Document-Copyleft-1.3-X](GFDL-1.3-only-x.txt) | `LicenseRef-Document-Copyleft-1.3-X-1.0` |
-| [GPL-2.0-only](../original-licenses/GPL-2.0-only.txt) | [Software-Copyleft-2.0-X](GPL-2.0-only-x.txt) | `LicenseRef-Software-Copyleft-2.0-X-1.0` |
-| [GPL-3.0-only](../original-licenses/GPL-3.0-only.txt) | [Software-Copyleft-3.0-X](GPL-3.0-only-x.txt) | `LicenseRef-Software-Copyleft-3.0-X-1.0` |
-| [ISC](../original-licenses/ISC.txt) | [ISC-X](ISC-x.txt) | `LicenseRef-ISC-X-1.0` |
-| [LGPL-2.1-only](../original-licenses/LGPL-2.1-only.txt) | [Library-Copyleft-2.1-X](LGPL-2.1-only-x.txt) | `LicenseRef-Library-Copyleft-2.1-X-1.0` |
-| [LGPL-3.0-only](../original-licenses/LGPL-3.0-only.txt) | [Library-Copyleft-3.0-X](LGPL-3.0-only-x.txt) | `LicenseRef-Library-Copyleft-3.0-X-1.0` |
-| [LPPL-1.3c](../original-licenses/LPPL-1.3c.txt) | [LPPL-1.3c-X](LPPL-1.3c-x.txt) | `LicenseRef-LPPL-1.3c-X-1.0` |
-| [MIT](../original-licenses/MIT.txt) | [MIT-X](MIT-x.txt) | `LicenseRef-MIT-X-1.0` |
-| [MIT-0](../original-licenses/MIT-0.txt) | [MIT-0-X](MIT-0-x.txt) | `LicenseRef-MIT-0-X-1.0` |
-| [MPL-2.0](../original-licenses/MPL-2.0.txt) | [File-Copyleft-2.0-X](MPL-2.0-x.txt) | `LicenseRef-File-Copyleft-2.0-X-1.0` |
-| [MS-PL](../original-licenses/MS-PL.txt) | [MS-PL-X](MS-PL-x.txt) | `LicenseRef-MS-PL-X-1.0` |
-| [MS-RL](../original-licenses/MS-RL.txt) | [MS-RL-X](MS-RL-x.txt) | `LicenseRef-MS-RL-X-1.0` |
-| [MulanPSL-2.0](../original-licenses/MulanPSL-2.0.txt) | [MulanPSL-2.0-X](MulanPSL-2.0-x.txt) | `LicenseRef-MulanPSL-2.0-X-1.0` |
-| [NCSA](../original-licenses/NCSA.txt) | [NCSA-X](NCSA-x.txt) | `LicenseRef-NCSA-X-1.0` |
-| [ODbL-1.0](../original-licenses/ODbL-1.0.txt) | [ODbL-1.0-X](ODbL-1.0-x.txt) | `LicenseRef-ODbL-1.0-X-1.0` |
-| [OFL-1.1](../original-licenses/OFL-1.1.txt) | [Font-Reciprocity-1.1-X](OFL-1.1-x.txt) | `LicenseRef-Font-Reciprocity-1.1-X-1.0` |
-| [OSL-3.0](../original-licenses/OSL-3.0.txt) | [Reciprocal-Deployment-3.0-X](OSL-3.0-x.txt) | `LicenseRef-Reciprocal-Deployment-3.0-X-1.0` |
-| [PostgreSQL](../original-licenses/PostgreSQL.txt) | [Database-Software-X](PostgreSQL-x.txt) | `LicenseRef-Database-Software-X-1.0` |
-| [Unlicense](../original-licenses/Unlicense.txt) | [Rights-Retained-Software-X](Unlicense-x.txt) | `LicenseRef-Rights-Retained-Software-X-1.0` |
-| [UPL-1.0](../original-licenses/UPL-1.0.txt) | [UPL-1.0-X](UPL-1.0-x.txt) | `LicenseRef-UPL-1.0-X-1.0` |
-| [Vim](../original-licenses/Vim.txt) | [Vim-X](Vim-x.txt) | `LicenseRef-Vim-X-1.0` |
-| [WTFPL](../original-licenses/WTFPL.txt) | [WTFPL-X](WTFPL-x.txt) | `LicenseRef-WTFPL-X-1.0` |
-| [Zlib](../original-licenses/Zlib.txt) | [Zlib-X](Zlib-x.txt) | `LicenseRef-Zlib-X-1.0` |
+| [0BSD](../original-licenses/0BSD.txt) | [0BSD-NC-X-1.0](0BSD-x.txt) | `LicenseRef-0BSD-NC-X-1.0` |
+| [AFL-3.0](../original-licenses/AFL-3.0.txt) | [AFL-3.0-NC-X-1.0](AFL-3.0-x.txt) | `LicenseRef-AFL-3.0-NC-X-1.0` |
+| [AGPL-3.0-only](../original-licenses/AGPL-3.0-only.txt) | [AGPL-3.0-only-NC-X-1.0](AGPL-3.0-only-x.txt) | `LicenseRef-AGPL-3.0-only-NC-X-1.0` |
+| [Apache-2.0](../original-licenses/Apache-2.0.txt) | [Contributor-Patent-2.0-NC-X-1.0](Apache-2.0-x.txt) | `LicenseRef-Contributor-Patent-2.0-NC-X-1.0` |
+| [Artistic-2.0](../original-licenses/Artistic-2.0.txt) | [Artistic-2.0-NC-X-1.0](Artistic-2.0-x.txt) | `LicenseRef-Artistic-2.0-NC-X-1.0` |
+| [BlueOak-1.0.0](../original-licenses/BlueOak-1.0.0.txt) | [BlueOak-1.0.0-NC-X-1.0](BlueOak-1.0.0-x.txt) | `LicenseRef-BlueOak-1.0.0-NC-X-1.0` |
+| [BSD-2-Clause](../original-licenses/BSD-2-Clause.txt) | [BSD-2-Clause-NC-X-1.0](BSD-2-Clause-x.txt) | `LicenseRef-BSD-2-Clause-NC-X-1.0` |
+| [BSD-2-Clause-Patent](../original-licenses/BSD-2-Clause-Patent.txt) | [BSD-2-Clause-Patent-NC-X-1.0](BSD-2-Clause-Patent-x.txt) | `LicenseRef-BSD-2-Clause-Patent-NC-X-1.0` |
+| [BSD-3-Clause](../original-licenses/BSD-3-Clause.txt) | [BSD-3-Clause-NC-X-1.0](BSD-3-Clause-x.txt) | `LicenseRef-BSD-3-Clause-NC-X-1.0` |
+| [BSD-3-Clause-Clear](../original-licenses/BSD-3-Clause-Clear.txt) | [BSD-3-Clause-Clear-NC-X-1.0](BSD-3-Clause-Clear-x.txt) | `LicenseRef-BSD-3-Clause-Clear-NC-X-1.0` |
+| [BSD-4-Clause](../original-licenses/BSD-4-Clause.txt) | [BSD-4-Clause-NC-X-1.0](BSD-4-Clause-x.txt) | `LicenseRef-BSD-4-Clause-NC-X-1.0` |
+| [BSL-1.0](../original-licenses/BSL-1.0.txt) | [BSL-1.0-NC-X-1.0](BSL-1.0-x.txt) | `LicenseRef-BSL-1.0-NC-X-1.0` |
+| [CC-BY-4.0](../original-licenses/CC-BY-4.0.txt) | [CC-BY-4.0-NC-X-1.0](CC-BY-4.0-x.txt) | `LicenseRef-CC-BY-4.0-NC-X-1.0` |
+| [CC-BY-SA-4.0](../original-licenses/CC-BY-SA-4.0.txt) | [CC-BY-SA-4.0-NC-X-1.0](CC-BY-SA-4.0-x.txt) | `LicenseRef-CC-BY-SA-4.0-NC-X-1.0` |
+| [CC0-1.0](../original-licenses/CC0-1.0.txt) | [CC0-1.0-NC-X-1.0](CC0-1.0-x.txt) | `LicenseRef-CC0-1.0-NC-X-1.0` |
+| [CECILL-2.1](../original-licenses/CECILL-2.1.txt) | [CECILL-2.1-NC-X-1.0](CECILL-2.1-x.txt) | `LicenseRef-CECILL-2.1-NC-X-1.0` |
+| [CERN-OHL-P-2.0](../original-licenses/CERN-OHL-P-2.0.txt) | [CERN-OHL-P-2.0-NC-X-1.0](CERN-OHL-P-2.0-x.txt) | `LicenseRef-CERN-OHL-P-2.0-NC-X-1.0` |
+| [CERN-OHL-S-2.0](../original-licenses/CERN-OHL-S-2.0.txt) | [CERN-OHL-S-2.0-NC-X-1.0](CERN-OHL-S-2.0-x.txt) | `LicenseRef-CERN-OHL-S-2.0-NC-X-1.0` |
+| [CERN-OHL-W-2.0](../original-licenses/CERN-OHL-W-2.0.txt) | [CERN-OHL-W-2.0-NC-X-1.0](CERN-OHL-W-2.0-x.txt) | `LicenseRef-CERN-OHL-W-2.0-NC-X-1.0` |
+| [ECL-2.0](../original-licenses/ECL-2.0.txt) | [ECL-2.0-NC-X-1.0](ECL-2.0-x.txt) | `LicenseRef-ECL-2.0-NC-X-1.0` |
+| [EPL-1.0](../original-licenses/EPL-1.0.txt) | [EPL-1.0-NC-X-1.0](EPL-1.0-x.txt) | `LicenseRef-EPL-1.0-NC-X-1.0` |
+| [EPL-2.0](../original-licenses/EPL-2.0.txt) | [EPL-2.0-NC-X-1.0](EPL-2.0-x.txt) | `LicenseRef-EPL-2.0-NC-X-1.0` |
+| [EUPL-1.1](../original-licenses/EUPL-1.1.txt) | [EUPL-1.1-NC-X-1.0](EUPL-1.1-x.txt) | `LicenseRef-EUPL-1.1-NC-X-1.0` |
+| [EUPL-1.2](../original-licenses/EUPL-1.2.txt) | [EUPL-1.2-NC-X-1.0](EUPL-1.2-x.txt) | `LicenseRef-EUPL-1.2-NC-X-1.0` |
+| [GFDL-1.3-only](../original-licenses/GFDL-1.3-only.txt) | [GFDL-1.3-only-NC-X-1.0](GFDL-1.3-only-x.txt) | `LicenseRef-GFDL-1.3-only-NC-X-1.0` |
+| [GPL-2.0-only](../original-licenses/GPL-2.0-only.txt) | [GPL-2.0-only-NC-X-1.0](GPL-2.0-only-x.txt) | `LicenseRef-GPL-2.0-only-NC-X-1.0` |
+| [GPL-3.0-only](../original-licenses/GPL-3.0-only.txt) | [GPL-3.0-only-NC-X-1.0](GPL-3.0-only-x.txt) | `LicenseRef-GPL-3.0-only-NC-X-1.0` |
+| [ISC](../original-licenses/ISC.txt) | [ISC-NC-X-1.0](ISC-x.txt) | `LicenseRef-ISC-NC-X-1.0` |
+| [LGPL-2.1-only](../original-licenses/LGPL-2.1-only.txt) | [LGPL-2.1-only-NC-X-1.0](LGPL-2.1-only-x.txt) | `LicenseRef-LGPL-2.1-only-NC-X-1.0` |
+| [LGPL-3.0-only](../original-licenses/LGPL-3.0-only.txt) | [LGPL-3.0-only-NC-X-1.0](LGPL-3.0-only-x.txt) | `LicenseRef-LGPL-3.0-only-NC-X-1.0` |
+| [LPPL-1.3c](../original-licenses/LPPL-1.3c.txt) | [LPPL-1.3c-NC-X-1.0](LPPL-1.3c-x.txt) | `LicenseRef-LPPL-1.3c-NC-X-1.0` |
+| [MIT](../original-licenses/MIT.txt) | [MIT-NC-X-1.0](MIT-x.txt) | `LicenseRef-MIT-NC-X-1.0` |
+| [MIT-0](../original-licenses/MIT-0.txt) | [MIT-0-NC-X-1.0](MIT-0-x.txt) | `LicenseRef-MIT-0-NC-X-1.0` |
+| [MPL-2.0](../original-licenses/MPL-2.0.txt) | [MPL-2.0-NC-X-1.0](MPL-2.0-x.txt) | `LicenseRef-MPL-2.0-NC-X-1.0` |
+| [MS-PL](../original-licenses/MS-PL.txt) | [MS-PL-NC-X-1.0](MS-PL-x.txt) | `LicenseRef-MS-PL-NC-X-1.0` |
+| [MS-RL](../original-licenses/MS-RL.txt) | [MS-RL-NC-X-1.0](MS-RL-x.txt) | `LicenseRef-MS-RL-NC-X-1.0` |
+| [MulanPSL-2.0](../original-licenses/MulanPSL-2.0.txt) | [MulanPSL-2.0-NC-X-1.0](MulanPSL-2.0-x.txt) | `LicenseRef-MulanPSL-2.0-NC-X-1.0` |
+| [NCSA](../original-licenses/NCSA.txt) | [NCSA-NC-X-1.0](NCSA-x.txt) | `LicenseRef-NCSA-NC-X-1.0` |
+| [ODbL-1.0](../original-licenses/ODbL-1.0.txt) | [ODbL-1.0-NC-X-1.0](ODbL-1.0-x.txt) | `LicenseRef-ODbL-1.0-NC-X-1.0` |
+| [OFL-1.1](../original-licenses/OFL-1.1.txt) | [OFL-1.1-NC-X-1.0](OFL-1.1-x.txt) | `LicenseRef-OFL-1.1-NC-X-1.0` |
+| [OSL-3.0](../original-licenses/OSL-3.0.txt) | [OSL-3.0-NC-X-1.0](OSL-3.0-x.txt) | `LicenseRef-OSL-3.0-NC-X-1.0` |
+| [PostgreSQL](../original-licenses/PostgreSQL.txt) | [PostgreSQL-NC-X-1.0](PostgreSQL-x.txt) | `LicenseRef-PostgreSQL-NC-X-1.0` |
+| [Unlicense](../original-licenses/Unlicense.txt) | [Unlicense-NC-X-1.0](Unlicense-x.txt) | `LicenseRef-Unlicense-NC-X-1.0` |
+| [UPL-1.0](../original-licenses/UPL-1.0.txt) | [UPL-1.0-NC-X-1.0](UPL-1.0-x.txt) | `LicenseRef-UPL-1.0-NC-X-1.0` |
+| [Vim](../original-licenses/Vim.txt) | [Vim-NC-X-1.0](Vim-x.txt) | `LicenseRef-Vim-NC-X-1.0` |
+| [WTFPL](../original-licenses/WTFPL.txt) | [WTFPL-NC-X-1.0](WTFPL-x.txt) | `LicenseRef-WTFPL-NC-X-1.0` |
+| [Zlib](../original-licenses/Zlib.txt) | [Zlib-NC-X-1.0](Zlib-x.txt) | `LicenseRef-Zlib-NC-X-1.0` |

@@ -1,6 +1,6 @@
-Communication-Copyleft-1.2-X
+EUPL-1.2-NC-X-1.0
 Version 1.0
-SPDX-License-Identifier: LicenseRef-Communication-Copyleft-1.2-X-1.0
+SPDX-License-Identifier: LicenseRef-EUPL-1.2-NC-X-1.0
 X license text by xiaLingLuo
 
 0. STRICT EXCLUSION — READ BEFORE USE

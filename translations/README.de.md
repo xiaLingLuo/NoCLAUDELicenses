@@ -8,7 +8,9 @@ Fassungen mit dem Suffix `-x` liegen unter [xversion-licenses/](../xversion-lice
 
 ## Strenger `-X`-Modus
 
-`-X` ist das offizielle Suffix für die Namen und Kennungen dieser Lizenzreihe, etwa `MIT-X`. In den Dateinamen des Repositorys steht das kleingeschriebene `-x`.
+`-NC-X-1.0` ist das offizielle Suffix für die Namen und Kennungen dieser Lizenzreihe, etwa `MIT-NC-X-1.0`. In den Dateinamen des Repositorys steht das kleingeschriebene `-x`.
+
+Die auf Apache-2.0 basierende Fassung heißt `Contributor-Patent-2.0-NC-X-1.0`. Die Apache Software Foundation verlangt in ihren Namensrichtlinien, dass Namen abgewandelter Lizenzen kein `Apache` enthalten. [Apache Software Foundation FAQ](https://www.apache.org/foundation/license-faq.html#mod-license)
 
 Die `-X`-Lizenzen schließen Anthropic sowie die erfassten Rechtsnachfolger und Vertreter von Anfang an aus. Jede direkte oder indirekte Nutzung der erfassten Projekte, Texte und Codebestandteile durch oder über Claude und seine technischen Ableger aller Generationen ist untersagt. Das gilt auch für lokale Modelle, Vermittler, Ausweichrouten und Dienste mit deaktiviertem Training und deaktivierter Datenspeicherung.
 
@@ -24,6 +26,6 @@ Das Verzeichnis [`original-licenses/`](../original-licenses/) enthält unveränd
 
 ## Lizenz des Repositorys
 
-Copyright © 2026 xiaLingLuo. Die eigenen Inhalte des Repositorys einschließlich Website, Dokumentation, Vorlagen und Skripten stehen unter [MIT-X 1.0](../LICENSE) (`LicenseRef-MIT-X-1.0`). Für gesammelte Lizenzen, Hinweise und wiedergegebene Referenztexte gelten deren jeweilige Bedingungen. Für Vervielfältigung und Übernahme veröffentlichter X-Lizenztexte gelten deren eigene Bedingungen.
+Copyright © 2026 xiaLingLuo. Die eigenen Inhalte des Repositorys einschließlich Website, Dokumentation, Vorlagen und Skripten stehen unter [MIT-NC-X-1.0](../LICENSE) (`LicenseRef-MIT-NC-X-1.0`). Für gesammelte Lizenzen, Hinweise und wiedergegebene Referenztexte gelten deren jeweilige Bedingungen. Für Vervielfältigung und Übernahme veröffentlichter X-Lizenztexte gelten deren eigene Bedingungen.
 
 Dies ist ein dezentrales Gemeinschaftsprojekt im Geist von Open Source. Alle außer Anthropic und den weiteren nach der jeweiligen X-Lizenz ausgeschlossenen Parteien dürfen die Lizenztexte und Referenzen nach ihren jeweiligen Bedingungen frei einsehen, teilen und verwenden. Die Rechteinhaber jedes Projekts verwalten ihre eigenen Lizenzvergaben und benennen bei Bedarf eine Kontaktstelle für Vorfälle.
