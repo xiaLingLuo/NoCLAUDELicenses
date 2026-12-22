@@ -26,7 +26,7 @@ Version 1.0 provides one self-contained X file per original. Copy the selected f
 
 Copyright © 2026 xiaLingLuo. The repository's original material, including the website, documentation, templates, and scripts, is licensed under [MIT-X 1.0](LICENSE) (`LicenseRef-MIT-X-1.0`). Collected license texts, notices, and reproduced reference material retain their own terms. Each published X license text carries its own terms for reproduction and adoption.
 
-For incident reports, use a private channel to contact [xiaLingLuo](https://github.com/xiaLingLuo). Keep evidence and incident details out of public issues.
+This is a decentralized, community-led initiative inspired by the spirit of open source. The license texts and references are freely available to study, share, and use under their respective terms. Each adopting project’s rights holders manage their own grants and designate their own incident contact when applicable.
 
 ## Repository utilities
 

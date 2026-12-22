@@ -26,4 +26,4 @@ Le dossier [`original-licenses/`](../original-licenses/) contient les textes int
 
 Copyright © 2026 xiaLingLuo. Les contenus originaux du dépôt, dont le site, la documentation, les modèles et les scripts, sont sous licence [MIT-X 1.0](../LICENSE) (`LicenseRef-MIT-X-1.0`). Les licences collectées, les notices et les textes reproduits à titre de référence conservent leurs propres conditions. La reproduction et l’adoption des textes X publiés suivent leurs conditions respectives.
 
-Pour signaler un incident, contactez [xiaLingLuo](https://github.com/xiaLingLuo) par un canal privé. Gardez les détails et les preuves hors des tickets publics.
+Ce projet communautaire décentralisé s’inspire de l’esprit de l’open source. Chacun peut librement consulter, partager et utiliser les licences et documents de référence, selon leurs conditions respectives. Les titulaires des droits de chaque projet gèrent leurs propres autorisations et désignent, s’il y a lieu, le contact du projet pour les incidents.

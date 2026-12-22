@@ -26,4 +26,4 @@ Das Verzeichnis [`original-licenses/`](../original-licenses/) enthält unveränd
 
 Copyright © 2026 xiaLingLuo. Die eigenen Inhalte des Repositorys einschließlich Website, Dokumentation, Vorlagen und Skripten stehen unter [MIT-X 1.0](../LICENSE) (`LicenseRef-MIT-X-1.0`). Für gesammelte Lizenzen, Hinweise und wiedergegebene Referenztexte gelten deren jeweilige Bedingungen. Für Vervielfältigung und Übernahme veröffentlichter X-Lizenztexte gelten deren eigene Bedingungen.
 
-Melde Vorfälle über einen privaten Kanal an [xiaLingLuo](https://github.com/xiaLingLuo). Veröffentliche keine Vorfalldetails oder Beweise in öffentlichen Issues.
+Dies ist ein dezentrales Gemeinschaftsprojekt im Geist von Open Source. Die Lizenztexte und Referenzen können nach ihren jeweiligen Bedingungen frei eingesehen, geteilt und verwendet werden. Die Rechteinhaber jedes Projekts verwalten ihre eigenen Lizenzvergaben und benennen bei Bedarf eine Kontaktstelle für Vorfälle.
