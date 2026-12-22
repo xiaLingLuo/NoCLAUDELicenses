@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse 47 custom -X licenses and the NoCLAUDELicenses reference collection, curated by xiaLingLuo.">
+  <meta name="theme-color" content="#f6f4ec">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="NO Anthropic Lincenses">
+  <meta property="og:description" content="A searchable library of custom -X licenses for code, text, and creative work.">
+  <meta property="og:url" content="https://noanthropic.org/">
+  <link rel="canonical" href="https://noanthropic.org/">
+  <link rel="alternate" hreflang="x-default" href="https://noanthropic.org/">
+  <link rel="alternate" hreflang="en" href="https://noanthropic.org/">
+  <link rel="alternate" hreflang="zh-CN" href="https://noanthropic.org/zh-cn/">
+  <link rel="alternate" hreflang="zh-TW" href="https://noanthropic.org/zh-tw/">
+  <link rel="alternate" hreflang="ru" href="https://noanthropic.org/ru/">
+  <link rel="alternate" hreflang="fr" href="https://noanthropic.org/fr/">
+  <link rel="alternate" hreflang="de" href="https://noanthropic.org/de/">
+  <link rel="alternate" hreflang="ja" href="https://noanthropic.org/ja/">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./catalog.js" defer></script>
+  <script src="./site.js" defer></script>
+  <title>NO Anthropic Lincenses</title>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="shell bar">
+      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"></span>NO Anthropic Lincenses</a>
+      <nav aria-label="Main navigation">
+        <a href="#library">Library</a>
+        <a href="#strict">Strict mode</a>
+        <a href="#adopt">Adopt</a>
+      </nav>
+      <div class="header-actions">
+        <details class="language-menu">
+          <summary aria-label="Choose language">English</summary>
+          <ul aria-label="Languages">
+            <li><a href="./index.html" lang="en" hreflang="en" aria-current="page">English</a></li>
+            <li><a href="./zh-cn/index.html" lang="zh-CN" hreflang="zh-CN">中文</a></li>
+            <li><a href="./zh-tw/index.html" lang="zh-TW" hreflang="zh-TW">正體中文</a></li>
+            <li><a href="./ru/index.html" lang="ru" hreflang="ru">Русский</a></li>
+            <li><a href="./fr/index.html" lang="fr" hreflang="fr">Français</a></li>
+            <li><a href="./de/index.html" lang="de" hreflang="de">Deutsch</a></li>
+            <li><a href="./ja/index.html" lang="ja" hreflang="ja">日本語</a></li>
+          </ul>
+        </details>
+        <a class="repo-link" href="https://github.com/xiaLingLuo/NoCLAUDELicenses">GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="shell hero" aria-labelledby="intro">
+      <div class="hero-copy">
+        <p class="kicker"><span></span> The NoCLAUDELicenses project</p>
+        <h1 id="intro">Share with those who respect <em>open source.</em></h1>
+        <p class="hero-description">A license library for people who want to share code, text, and creative work while withholding permission from Anthropic, Claude, and their covered successors and derivatives.</p>
+        <div class="actions">
+          <a class="button button-primary" href="#library">Explore the licenses <span aria-hidden="true">↓</span></a>
+          <a class="button button-secondary" href="https://github.com/xiaLingLuo/NoCLAUDELicenses">View repository <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="hero-plate" aria-hidden="true">
+        <div class="plate-top"><span>LICENSE SERIES</span><span>FIG. 01</span></div>
+        <div class="plate-art"><i></i><b></b></div>
+        <div class="plate-bottom"><span>NOANTHROPIC.ORG</span><span>EDITION 1.0</span></div>
+      </div>
+    </section>
+
+    <div class="shell facts" aria-label="Collection at a glance">
+      <div><strong>47</strong><span>Custom licenses</span></div>
+      <div><strong>−X</strong><span>Strict exclusion terms</span></div>
+      <div><strong>1.0</strong><span>Initial edition</span></div>
+    </div>
+
+    <section class="shell section" id="library" aria-labelledby="library-title">
+      <div class="section-heading">
+        <div><p class="kicker">The collection</p><h2 id="library-title">License library</h2></div>
+        <p>Find the custom edition by its name, its original reference, or its license identifier. Each text is self-contained.</p>
+      </div>
+      <div id="catalog-panel" class="catalog" data-license-root="./licenses/"
+        data-reference="Reference" data-count-one="{count} license" data-count-many="{count} licenses"
+        data-partial-count="{shown} of {total}" data-show-all="Show all {count} licenses"
+        data-show-featured="Show featured licenses" hidden>
+        <div class="catalog-toolbar">
+          <div class="search">
+            <span aria-hidden="true"></span>
+            <label class="sr-only" for="license-search">Search licenses</label>
+            <input type="search" id="license-search" placeholder="Search by name or reference" autocomplete="off">
+          </div>
+          <p class="result-count" id="result-count" role="status"></p>
+        </div>
+        <ul class="license-grid" id="license-list"></ul>
+        <p class="empty" id="empty-result" hidden>No matches. Try a reference like MIT, Apache, or GPL.</p>
+        <div class="catalog-footer">
+          <p>Plain-text files</p>
+          <button id="show-all" type="button" aria-controls="license-list" aria-expanded="false">Show all 47 licenses <span aria-hidden="true">↓</span></button>
+        </div>
+      </div>
+      <noscript><p class="noscript"><a href="https://github.com/xiaLingLuo/NoCLAUDELicenses/tree/master/xversion-licenses">Browse the complete library on GitHub ↗</a></p></noscript>
+    </section>
+
+    <section class="policy" id="strict" aria-labelledby="strict-title">
+      <div class="shell section">
+        <div class="section-heading">
+          <div><p class="kicker">The terms</p><h2 id="strict-title">Strict mode</h2></div>
+          <p>Every −X edition pairs its ordinary license conditions with a common set of exclusions and duties.</p>
+        </div>
+        <div class="policy-grid">
+          <article><span class="policy-icon" aria-hidden="true">⊘</span><h3>Who is excluded</h3><p>The −X grant excludes Anthropic and covered affiliates, successors, and proxies. It prohibits use by, for, with, or through Claude and covered technical descendants at any generation.</p></article>
+          <article><span class="policy-icon" aria-hidden="true">↳</span><h3>What happens downstream</h3><p>Restrictions follow covered material through redistribution and processing. Check AI routes before use and suspend them when a specific exclusion risk cannot be resolved.</p></article>
+          <article><span class="policy-icon" aria-hidden="true">!</span><h3>How breaches are handled</h3><p>Prohibited submission, access, or use ends the affected permission immediately. Incident duties include private reporting and evidence preservation. Ordinary notice mistakes follow the base conditions.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell section" id="adopt" aria-labelledby="adopt-title">
+      <div class="section-heading">
+        <div><p class="kicker">Use in a project</p><h2 id="adopt-title">Adopt a license</h2></div>
+        <p>Choose the ordinary conditions you need and review the complete −X text before publishing.</p>
+      </div>
+      <ol class="steps">
+        <li><h3>Choose an edition</h3><p>Find the matching reference in the library and review its schedule, existing grants, and third-party terms.</p></li>
+        <li><h3>Copy the full text</h3><p>Save the selected edition as <code>LICENSE</code> in your project. Include the reference appendix when present.</p></li>
+        <li><h3>Publish the project notice</h3><p>Identify the rights holders, covered material, separate terms, and a monitored private incident contact.</p></li>
+      </ol>
+      <p class="terms-note">The complete license governs. Earlier grants and mandatory exceptions may still apply.</p>
+    </section>
+
+    <section class="shell collection" aria-labelledby="collection-title">
+      <div>
+        <p class="kicker">On GitHub</p>
+        <h2 id="collection-title">Inside the repository</h2>
+        <p>xiaLingLuo curates original No Claude licenses and standard license texts for comparison. The −X series includes adaptations from both kinds of source.</p>
+      </div>
+      <div class="collection-links">
+        <a href="https://github.com/xiaLingLuo/NoCLAUDELicenses/tree/master/original-licenses"><span><strong>Original license references</strong><small>Standard texts without No Claude clauses, for comparison</small></span><span aria-hidden="true">↗</span></a>
+        <a href="https://github.com/xiaLingLuo/NoCLAUDELicenses/tree/master/the-shop.mitnc"><span><strong>the-shop / mitnc</strong><small>Collected No Claude license</small></span><span aria-hidden="true">↗</span></a>
+        <a href="https://github.com/xiaLingLuo/NoCLAUDELicenses/tree/master/PerryLink.agplnc"><span><strong>PerryLink / agplnc</strong><small>Collected No Claude license</small></span><span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="shell bar">
+      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"></span>noanthropic.org</a>
+      <div class="footer-meta">
+        <p>Copyright © 2026 xiaLingLuo</p>
+        <p>Maintained by <a href="https://github.com/xiaLingLuo">xiaLingLuo</a></p>
+        <p><a href="./licenses/MIT-x.txt">Site license · MIT-X 1.0</a></p>
+      </div>
+      <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+</body>
+</html>

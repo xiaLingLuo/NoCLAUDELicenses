@@ -1,0 +1,935 @@
+Software-Reciprocity-2.1-X
+Version 1.0
+SPDX-License-Identifier: LicenseRef-Software-Reciprocity-2.1-X-1.0
+X license text by xiaLingLuo
+
+0. STRICT EXCLUSION — READ BEFORE USE
+
+No grant to Anthropic, its successors or other Excluded Parties. No use
+by, for or through Claude or any Excluded System, however many
+generations removed. This includes local use, inference, agents and
+intermediaries, even with training and retention disabled. Submission to
+an excluded destination ends the affected grant immediately. Deliberate
+evasion and intentional concealment each bar automatic reinstatement.
+Section 11 requires checks for specific risks. Incident response duties
+in sections 12–14 survive termination. Ordinary notice errors follow the
+Base Rules.
+
+1. Work, parties and acceptance
+
+Each "Licensor" offers only rights it controls. The "Work" is the
+project, code, text, documentation, data, designs, media or other
+material that the Licensor designates under this License. A project-wide
+designation covers the Licensor's material in that project except
+identified exclusions. "Covered Material" includes the Work and every
+part, copy, adaptation or extract at any generation to the extent the use
+in question requires a Licensor's permission. The Base Rules determine
+the scope of reciprocal licensing, including any whole-work or file-level
+conditions.
+
+"You" means the person or entity exercising rights under this License. An
+"Eligible Recipient" is a person or entity outside section 3 with no
+continuing bar for that Work under sections 15 or 16. By exercising a
+right offered here You accept this License, subject to any further
+acceptance requirements of the Base Rules. Possession alone does not
+establish assent. An Excluded Party cannot accept this offer, directly or
+through another person.
+
+2. One grant and order of application
+
+Each Licensor grants each Eligible Recipient the rights in Schedule A on
+its stated terms, subject to sections 1–19. The "Base Rules" are the
+ordinary terms specified by Schedule A, including any reference
+provisions it incorporates. Commercial use remains available as the Base
+Rules allow. Independent components and third-party rights keep their own
+terms.
+
+Mandatory law controls. Sections 1–19 govern conflicts with Schedule A.
+Schedule A governs conflicts with any incorporated reference text. In
+sections 0–19 unqualified section numbers refer to these X provisions. In
+Schedule A they refer to the reference document, unless marked as X. The
+grant, conditions, notices and exclusions form one license. No part
+offers the Work separately under a standard license. Only the X terms and
+Schedule A determine how reference provisions apply to the Work.
+
+3. Excluded Parties
+
+An "Excluded Party" is any of the following within the scope stated.
+
+(a) Both "Anthropic, PBC" and "Anthropic Ireland, Limited", including
+under any other names, and every entity directly or indirectly
+controlling, controlled by or under common control with either of them.
+Control includes at least half the voting power or the actual power to
+direct relevant management or operations through ownership, agreement,
+voting arrangements or other means.
+
+(b) Every successor, assignee, acquirer, spin-off or other recipient of a
+business, team, model, intellectual property portfolio or operational
+assets of a party in (a) or (b), to the extent of the inherited business,
+assets or activity and their continuation. Apply the control test in (a)
+at each step to that business. This rule follows further transfers
+without a limit on generations, even after common control ends.
+
+(c) Any person or organization to the extent acting directly or
+indirectly for, at the direction of, or as a conduit for any party in
+this section or for the operation, procurement or improvement of an
+Excluded System. This includes officers, employees, contractors at every
+tier, data brokers, resellers and proxies in that capacity. Status based
+on an activity applies to that activity and corresponding access. A
+separate personal activity does not become excluded solely because of a
+person's job.
+
+4. Excluded Systems
+
+Every version of Claude, Claude Code, and each model, product, service,
+agent, crawler, browser, application, pipeline or automated component
+developed, provided, operated or controlled by a party in section 3(a) or
+through the inherited activity in section 3(b) is an Excluded System.
+This includes internal, research, preview, discontinued and successor
+systems. It includes ClaudeBot, Claude-User, Claude-SearchBot and
+Claude-Agent. Names, endpoints and user-agent strings are illustrative.
+
+5. Derivation at every generation
+
+Every successor, fork, adaptation or technical descendant of ANY Excluded
+System is itself an Excluded System. Reapply this rule to each result,
+including combinations with independent systems, without limit on depth,
+number of intermediaries, elapsed time, proportion inherited, geography,
+ownership, branding, format, hosting, connectivity or public
+availability.
+
+Technical descent includes transfer of weights, checkpoints, layers or
+adapters, fine-tuning, LoRA or QLoRA adaptation, merging, compression,
+quantization, pruning, conversion, reconstruction and distillation. It
+also includes using an Excluded System or its outputs as a teacher,
+training corpus, synthetic examples, labels, preferences, rewards or
+other supervision to impart its capabilities or reproduce its behavior,
+including through successive datasets, students and reward models. A
+technical link may be established by provenance, training or deployment
+evidence. Similar behavior, independent implementation of a compatible
+interface or a shared public standard alone does not establish descent.
+
+A system containing an excluded component remains covered by this rule as
+a combination. A separate router, wrapper, integration or multi-model
+service is excluded to the extent it incorporates, invokes, exposes or
+routes to an Excluded System. Merely offering separate, isolated routes
+does not merge the underlying models. A genuinely isolated route to an
+independent system may be used subject to section 11. Removing an
+endpoint does not cure inherited technical descent.
+
+6. Rights withheld
+
+No copyright, patent, database or other right, waiver, consent, covenant
+or immunity under this License extends to an Excluded Party or to use by,
+for, with or through an Excluded Party or Excluded System. No purported
+grant to that extent takes effect. This limit applies from the outset to
+every contributor grant, downstream offer and patent extension. The
+Licensor reserves all rights it controls against those uses.
+
+7. Prohibited use and supply
+
+You must never use Covered Material by means of, for, with or through an
+Excluded Party or Excluded System. You must never submit, provide, sell
+or license it to them, or direct, enable or permit their access or use.
+These prohibitions apply to all or part of the material and to both
+direct and indirect acts. This covers access, viewing, execution,
+modification, copying, distribution, storage, caching, backup, crawling,
+search, indexing, retrieval, embedding, inference, translation, code
+review, training, evaluation, benchmarking, distillation, synthetic
+generation and every other purpose.
+
+This applies to human and automated work, local and hosted deployments,
+free and paid accounts, private sessions, cloud providers, plugins, IDEs,
+subagents, fallback routing and background analysis. The prohibition
+applies even if training, logging and retention are disabled, the channel
+is encrypted or processing is transient. Unrelated work stays outside
+this condition.
+
+8. No evasion
+
+You may not accomplish indirectly any restricted act, including by
+splitting requests, relaying data, encoding, translation, compilation,
+screenshots, pseudocode, syntax trees, vectors, summaries,
+reconstruction, intermediate models or changes to identity, packaging or
+ownership. You must not use rights here to prepare or arrange a
+substitute for delivery to an excluded destination, even if the final
+output by itself needs no copyright permission. Independent ideas, facts
+and outputs are subject to section 18. This covenant governs Your
+handling of the Work and deliberate circumvention through that handling.
+
+9. Public access and mining
+
+To the extent available under applicable law each Licensor expressly
+reserves all text and data mining, extraction and reproduction rights
+against excluded parties, systems and uses, including under Article 4(3)
+of Directive (EU) 2019/790 as implemented. Preserve any accompanying
+targeted rights reservation when redistributing the material in a medium
+that supports it. The Licensor may publish further machine-readable
+signals.
+
+Ordinary untargeted publication or mirroring does not by itself
+constitute prohibited supply merely because an excluded user might visit.
+It grants no permission here to that user. No one must identify anonymous
+readers. Targeted delivery, processing through excluded tools and
+granting a host rights You lack remain prohibited. Check any separate
+platform grant before relying on this License to publish. If required
+platform terms exceed Your rights, obtain independent authority or use
+another channel.
+
+10. Downstream continuity
+
+On distribution or conveyance of Covered Material, pass on the complete
+License, its scope and required notices in the forms the Base Rules
+require. Where those rules allow a link, use a stable link to this exact
+complete X edition. Where they dispense with all license notices for a
+form of distribution, that exemption applies to ordinary distribution in
+that form. It never authorizes an excluded use. Section 11 governs a
+directed transfer or processing arrangement presenting specific risk.
+
+Each permitted sublicense, transfer, secondary offer, exception, patent
+extension and further distribution must preserve sections 1–19 and the
+applicable Schedule for Covered Material, including verification,
+evidence, reporting, containment and termination duties at every tier.
+For a directed transfer or processing arrangement presenting a specific
+section 11 risk, give the recipient these terms and secure equivalent
+binding duties before access, including for onward processing. Any
+attempt to grant broader rights under this License is ineffective to that
+extent. Automatic grants and required offers of source or materials reach
+only Eligible Recipients. Comply with all remaining source duties.
+
+These conditions are integral limits of this independent grant. They
+cannot be removed as additional terms, waived by a downstream distributor
+or displaced by a compatible, secondary, later or alternative license.
+Other terms may cover separate material as the Base Rules permit. Where
+simultaneous compliance is impossible this License supplies no permission
+for that combination or distribution. It confers no power to change
+another person's license or require another licensor to change it.
+
+11. Checks before and during processing
+
+Before using an AI service or automated model route for Covered Material,
+check whether excluded processing is possible. A specific risk includes
+an unknown or changing backend, a shared route with an excluded option,
+an unverified fallback or a credible indication of excluded involvement
+in a transfer, change of control or existing arrangement. Ordinary use
+without a specific risk, including verified isolated processing by an
+independent system, requires no special audit, identity check or log.
+
+Where a specific risk exists, first establish recipients, model lineage,
+providers, subprocessors, enabled features and actual permitted routes
+using reliable documentation, settings, commitments or other verifiable
+evidence. Disable excluded paths. If You cannot reasonably verify
+separation, do not proceed. Check again on material changes to control,
+models, providers, routing or settings and on credible new information.
+Suspend affected processing until resolved. A successful check never
+authorizes actual excluded processing.
+
+12. Records and incident trigger
+
+For arrangements presenting a specific risk under section 11, retain the
+minimum lawful record sufficient to trace the version or digest, origin,
+date, destination, backend, verification, authorized onward routes and
+disposition. Keep it only as long as needed to verify an active
+arrangement or resolve an incident. Use non-personal identifiers where
+feasible. Erase or anonymize records when no longer necessary, subject to
+lawful preservation duties.
+
+An Incident starts when You know or have reasonable grounds to suspect a
+diversion, prohibited use, evasion or loss of eligibility involving Your
+handling of Covered Material, including an event in section 16. A
+credible report suffices. A final finding is unnecessary. Record the
+earliest such time. The initial deadlines in sections 13 and 14 run from
+that time in elapsed hours or calendar days. An investigation by itself
+is no admission.
+
+13. Containment and notification
+
+When an Incident starts, immediately suspend the affected route, isolate
+affected material, revoke excluded access within Your authority and
+lawfully preserve necessary evidence. At all times, including before a
+report or inquiry, do not intentionally falsify or conceal relevant
+facts, obstruct a lawful inquiry or destroy, alter or suppress relevant
+evidence to frustrate verification or response.
+
+Within 24 hours notify affected Licensors or their designated contact
+privately of the known scope, timing, routes, containment and a means of
+follow-up. Use the project security contact or responsible maintainer if
+necessary. If no lawful channel is available, document attempts and send
+promptly when one becomes available. Within 72 hours provide a
+preliminary report and notify affected intermediaries and downstream
+handlers to stop, preserve evidence, investigate and relay the notice
+through each affected tier. Avoid further prohibited disclosure.
+
+14. Trace, remedy and verify
+
+Trace all affected branches as far as lawfully possible, including
+copies, mirrors, backups, caches, indexes, embeddings, training and
+evaluation sets, adaptations, checkpoints, weights, synthetic data,
+distilled models and further descendants. Send reports to the Licensors
+or contacts in section 13. Within 14 days report findings, evidence of
+lineage, unresolved routes, recipients, impacts and measures taken.
+Within 30 days provide a truthful disposition statement with available
+evidence of return, deletion, isolation or other action and remaining
+risk. If unresolved, update every 30 days and promptly on resolution.
+
+Within Your authority, stop the affected use, recover or remove
+unauthorized copies and prevent restoration from backups. Seek equivalent
+action and written confirmation from affected downstream handlers. If
+removal or separation is infeasible, isolate affected artifacts from
+further excluded use, explain the limits and document mitigation. Correct
+inaccurate reports promptly. A report of a false alarm may close the
+Incident with reasons and evidence. Supply proportionate supporting
+information on reasonable, incident-specific requests by the Licensor.
+
+Use secure channels and disclose only what is lawful and necessary.
+Respect data protection, privilege, confidentiality, preservation orders
+and mandatory deadlines. Use redaction and summaries where necessary. If
+law or objective impossibility prevents a step in sections 12–14,
+document why, perform available alternatives and complete the step
+promptly when possible. These duties confer no right to enter systems,
+demand unrelated records, collect unnecessary personal data or compel a
+third party.
+
+15. Breaches and termination
+
+(a) Ordinary attribution, notice, source delivery or other Base Rule
+failures unconnected to prohibited conduct follow the Base Rules alone,
+including their conditions, termination provisions and any cure rights.
+An innocent notice omission alone never triggers special termination.
+
+(b) Actual prohibited submission, provision of access or use under
+sections 6–8 immediately and automatically ends Your permissions for the
+affected Work, even if unintended or discovered only later.
+
+(c) Each of the following is an independent serious breach that ends Your
+permissions for the affected Work immediately and automatically, even if
+no transfer succeeds. This applies to deliberate evasion, knowing
+facilitation of prohibited conduct, and each intentional act of
+concealment, falsification, obstruction, destruction, alteration or
+suppression prohibited by section 13. A breach after termination remains
+independently actionable to the extent allowed by law.
+
+(d) For other failures under sections 9–14 outside (a)–(c), suspend the
+affected activity and correct the failure promptly. A material failure
+left uncorrected for 30 days after written notice from the affected
+Licensor terminates its grant. Timely correction preserves it. This
+period does not extend reporting deadlines or permit continued risky
+processing. Base Rule termination provisions do not accelerate
+termination for a failure governed solely by this paragraph.
+
+(e) No ordinary cure or automatic reinstatement applies to termination
+under (b)–(d) or section 16. Only the affected Licensor's express written
+reinstatement can restore its grant, and only when the recipient is
+outside section 3. A new download, mirror, account, proxy, transfer or
+reissue of the same material cannot restore it. Reinstatement cannot
+authorize an excluded use. A compliant downstream recipient keeps its
+independently valid rights subject to this License.
+
+16. Changes in control or eligibility
+
+If You become an Excluded Party, all affected permissions end immediately
+to the extent of that status. This event triggers sections 12–14 even
+without a new transfer. Before any foreseeable change, segregate affected
+copies, repositories, credentials, backups and processing routes to
+prevent excluded access. Revoke access at the change. A predecessor must
+not deliver material to an ineligible successor. Ceasing to be excluded
+does not itself restore the grant. Section 15(e) applies.
+
+17. Enforcement and survival
+
+The exclusions limit the grant. A licensee also promises to perform the
+applicable verification, response and downstream duties. Affected rights
+holders may seek the remedies available under applicable law, including
+orders to stop use, preserve evidence, obtain an accounting, recover
+damages or require lawful disposal. Base Rule limitations and mandatory
+protections apply. No damages amount is presumed.
+
+After termination, the limits on further use, accrued claims,
+restrictions on reacquisition and sections 12–14, 15(c), 15(e) and 16–18
+survive for prior handling and unresolved Incidents. Retain only what is
+lawful and necessary for those purposes. Necessary lawful preservation
+and secure disposal solely for response do not restore any use permission
+or authorize excluded processing. No reporting covenant is imposed merely
+by being refused a license.
+
+18. Independent rights and mandatory law
+
+This License affects only rights a Licensor can grant. It preserves
+earlier valid grants and ownership of independent contributions. It
+imposes no contractual duties on anyone who has not accepted this offer.
+Tracing an artifact does not establish copyright in it. A prohibited act
+remains a breach by the licensee even if its result is independently
+usable. Mandatory exceptions, lawful exhaustion, non-waivable research
+and other rights that cannot be restricted by agreement prevail. No duty
+requires an unlawful act. Enforce each provision to the lawful extent and
+sever any unenforceable remainder without enlarging the grant to excluded
+uses except as required by law.
+
+19. Fixed edition and notice
+
+Only this named X edition is offered. A later publication, change of
+steward, translation or proxy decision does not amend it. The English X
+provisions control their translations subject to mandatory law. A
+language rule in the Base Rules governs their own interpretation. Base
+examples and blanks are illustrative. The project's actual notice
+identifies its rights holders, scope, contact and any special
+designations. Preserve genuine third-party notices. No upstream
+endorsement is claimed. Eligible adopters may reproduce and distribute
+the complete X instrument verbatim for adoption, notice and reference
+subject to the exclusions. Any reproduced reference document retains its
+own copying terms.
+
+SCHEDULE A — ORDINARY GRANT AND CONDITIONS
+
+All operative terms of the reference document at the end of this file
+apply as Base Rules subject to X sections 1–19 and the adjustments in
+this schedule.
+For that purpose, references to the governing license or agreement mean
+this X edition, and references to the licensed subject and rights holders
+mean their counterparts under X section 1. Read any public grant, waiver,
+source offer, automatic extension, unrestricted operation or right to
+pass on permissions subject to X sections 3–10. Verification, incident
+obligations and special termination are governed by X sections 11–18.
+
+The reference's document authorship, amendments, publishing authority,
+sample notices and instructions do not govern this X text or offer
+the Work under a second license. Read project-specific fields using
+the actual project notice. Reproduce any required permission text by
+including this whole file. Internal references within the reference
+document retain their original numbering. The reference alone does not
+identify its authors or stewards as Licensors of the Work.
+
+Retain Base articles 3–5 on acceptance, use, distribution, access to
+source, documentation and notices. The scope for separate External
+Modules is preserved. The routes to other licenses in article 5.3.4 and
+to later versions in article 12 are unavailable for Covered Material.
+Articles 8–10 and 13 continue for liability, warranty, ordinary
+termination and disputes.
+
+This custom license differs from CECILL-2.1.
+Source SHA-256 (LF): 4ea234937bc7b0aa5247e436690d1eb9324875bc7590ecde50befd38e35190a5
+https://github.com/xiaLingLuo/NoCLAUDELicenses/blob/3d4e86c4fc8757b11fa65d7172726f645c66c429/original-licenses/CECILL-2.1.txt
+
+REFERENCE DOCUMENT FOR SCHEDULE A
+The following text supplies the incorporated Base Rules only.
+It makes no separate offer for the Work. The source digest above
+identifies the original before removal of trailing spaces.
+
+
+  CeCILL FREE SOFTWARE LICENSE AGREEMENT
+
+Version 2.1 dated 2013-06-21
+
+
+    Notice
+
+This Agreement is a Free Software license agreement that is the result
+of discussions between its authors in order to ensure compliance with
+the two main principles guiding its drafting:
+
+  * firstly, compliance with the principles governing the distribution
+    of Free Software: access to source code, broad rights granted to users,
+  * secondly, the election of a governing law, French law, with which it
+    is conformant, both as regards the law of torts and intellectual
+    property law, and the protection that it offers to both authors and
+    holders of the economic rights over software.
+
+The authors of the CeCILL (for Ce[a] C[nrs] I[nria] L[ogiciel] L[ibre])
+license are:
+
+Commissariat à l'énergie atomique et aux énergies alternatives - CEA, a
+public scientific, technical and industrial research establishment,
+having its principal place of business at 25 rue Leblanc, immeuble Le
+Ponant D, 75015 Paris, France.
+
+Centre National de la Recherche Scientifique - CNRS, a public scientific
+and technological establishment, having its principal place of business
+at 3 rue Michel-Ange, 75794 Paris cedex 16, France.
+
+Institut National de Recherche en Informatique et en Automatique -
+Inria, a public scientific and technological establishment, having its
+principal place of business at Domaine de Voluceau, Rocquencourt, BP
+105, 78153 Le Chesnay cedex, France.
+
+
+    Preamble
+
+The purpose of this Free Software license agreement is to grant users
+the right to modify and redistribute the software governed by this
+license within the framework of an open source distribution model.
+
+The exercising of this right is conditional upon certain obligations for
+users so as to preserve this status for all subsequent redistributions.
+
+In consideration of access to the source code and the rights to copy,
+modify and redistribute granted by the license, users are provided only
+with a limited warranty and the software's author, the holder of the
+economic rights, and the successive licensors only have limited liability.
+
+In this respect, the risks associated with loading, using, modifying
+and/or developing or reproducing the software by the user are brought to
+the user's attention, given its Free Software status, which may make it
+complicated to use, with the result that its use is reserved for
+developers and experienced professionals having in-depth computer
+knowledge. Users are therefore encouraged to load and test the
+suitability of the software as regards their requirements in conditions
+enabling the security of their systems and/or data to be ensured and,
+more generally, to use and operate it in the same conditions of
+security. This Agreement may be freely reproduced and published,
+provided it is not altered, and that no provisions are either added or
+removed herefrom.
+
+This Agreement may apply to any or all software for which the holder of
+the economic rights decides to submit the use thereof to its provisions.
+
+Frequently asked questions can be found on the official website of the
+CeCILL licenses family (http://www.cecill.info/index.en.html) for any
+necessary clarification.
+
+
+    Article 1 - DEFINITIONS
+
+For the purpose of this Agreement, when the following expressions
+commence with a capital letter, they shall have the following meaning:
+
+Agreement: means this license agreement, and its possible subsequent
+versions and annexes.
+
+Software: means the software in its Object Code and/or Source Code form
+and, where applicable, its documentation, "as is" when the Licensee
+accepts the Agreement.
+
+Initial Software: means the Software in its Source Code and possibly its
+Object Code form and, where applicable, its documentation, "as is" when
+it is first distributed under the terms and conditions of the Agreement.
+
+Modified Software: means the Software modified by at least one
+Contribution.
+
+Source Code: means all the Software's instructions and program lines to
+which access is required so as to modify the Software.
+
+Object Code: means the binary files originating from the compilation of
+the Source Code.
+
+Holder: means the holder(s) of the economic rights over the Initial
+Software.
+
+Licensee: means the Software user(s) having accepted the Agreement.
+
+Contributor: means a Licensee having made at least one Contribution.
+
+Licensor: means the Holder, or any other individual or legal entity, who
+distributes the Software under the Agreement.
+
+Contribution: means any or all modifications, corrections, translations,
+adaptations and/or new functions integrated into the Software by any or
+all Contributors, as well as any or all Internal Modules.
+
+Module: means a set of sources files including their documentation that
+enables supplementary functions or services in addition to those offered
+by the Software.
+
+External Module: means any or all Modules, not derived from the
+Software, so that this Module and the Software run in separate address
+spaces, with one calling the other when they are run.
+
+Internal Module: means any or all Module, connected to the Software so
+that they both execute in the same address space.
+
+GNU GPL: means the GNU General Public License version 2 or any
+subsequent version, as published by the Free Software Foundation Inc.
+
+GNU Affero GPL: means the GNU Affero General Public License version 3 or
+any subsequent version, as published by the Free Software Foundation Inc.
+
+EUPL: means the European Union Public License version 1.1 or any
+subsequent version, as published by the European Commission.
+
+Parties: mean both the Licensee and the Licensor.
+
+These expressions may be used both in singular and plural form.
+
+
+    Article 2 - PURPOSE
+
+The purpose of the Agreement is the grant by the Licensor to the
+Licensee of a non-exclusive, transferable and worldwide license for the
+Software as set forth in Article 5 <#scope> hereinafter for the whole
+term of the protection granted by the rights over said Software.
+
+
+    Article 3 - ACCEPTANCE
+
+3.1 The Licensee shall be deemed as having accepted the terms and
+conditions of this Agreement upon the occurrence of the first of the
+following events:
+
+  * (i) loading the Software by any or all means, notably, by
+    downloading from a remote server, or by loading from a physical medium;
+  * (ii) the first time the Licensee exercises any of the rights granted
+    hereunder.
+
+3.2 One copy of the Agreement, containing a notice relating to the
+characteristics of the Software, to the limited warranty, and to the
+fact that its use is restricted to experienced users has been provided
+to the Licensee prior to its acceptance as set forth in Article 3.1
+<#accepting> hereinabove, and the Licensee hereby acknowledges that it
+has read and understood it.
+
+
+    Article 4 - EFFECTIVE DATE AND TERM
+
+
+      4.1 EFFECTIVE DATE
+
+The Agreement shall become effective on the date when it is accepted by
+the Licensee as set forth in Article 3.1 <#accepting>.
+
+
+      4.2 TERM
+
+The Agreement shall remain in force for the entire legal term of
+protection of the economic rights over the Software.
+
+
+    Article 5 - SCOPE OF RIGHTS GRANTED
+
+The Licensor hereby grants to the Licensee, who accepts, the following
+rights over the Software for any or all use, and for the term of the
+Agreement, on the basis of the terms and conditions set forth hereinafter.
+
+Besides, if the Licensor owns or comes to own one or more patents
+protecting all or part of the functions of the Software or of its
+components, the Licensor undertakes not to enforce the rights granted by
+these patents against successive Licensees using, exploiting or
+modifying the Software. If these patents are transferred, the Licensor
+undertakes to have the transferees subscribe to the obligations set
+forth in this paragraph.
+
+
+      5.1 RIGHT OF USE
+
+The Licensee is authorized to use the Software, without any limitation
+as to its fields of application, with it being hereinafter specified
+that this comprises:
+
+ 1. permanent or temporary reproduction of all or part of the Software
+    by any or all means and in any or all form.
+
+ 2. loading, displaying, running, or storing the Software on any or all
+    medium.
+
+ 3. entitlement to observe, study or test its operation so as to
+    determine the ideas and principles behind any or all constituent
+    elements of said Software. This shall apply when the Licensee
+    carries out any or all loading, displaying, running, transmission or
+    storage operation as regards the Software, that it is entitled to
+    carry out hereunder.
+
+
+      5.2 ENTITLEMENT TO MAKE CONTRIBUTIONS
+
+The right to make Contributions includes the right to translate, adapt,
+arrange, or make any or all modifications to the Software, and the right
+to reproduce the resulting software.
+
+The Licensee is authorized to make any or all Contributions to the
+Software provided that it includes an explicit notice that it is the
+author of said Contribution and indicates the date of the creation thereof.
+
+
+      5.3 RIGHT OF DISTRIBUTION
+
+In particular, the right of distribution includes the right to publish,
+transmit and communicate the Software to the general public on any or
+all medium, and by any or all means, and the right to market, either in
+consideration of a fee, or free of charge, one or more copies of the
+Software by any means.
+
+The Licensee is further authorized to distribute copies of the modified
+or unmodified Software to third parties according to the terms and
+conditions set forth hereinafter.
+
+
+        5.3.1 DISTRIBUTION OF SOFTWARE WITHOUT MODIFICATION
+
+The Licensee is authorized to distribute true copies of the Software in
+Source Code or Object Code form, provided that said distribution
+complies with all the provisions of the Agreement and is accompanied by:
+
+ 1. a copy of the Agreement,
+
+ 2. a notice relating to the limitation of both the Licensor's warranty
+    and liability as set forth in Articles 8 and 9,
+
+and that, in the event that only the Object Code of the Software is
+redistributed, the Licensee allows effective access to the full Source
+Code of the Software for a period of at least three years from the
+distribution of the Software, it being understood that the additional
+acquisition cost of the Source Code shall not exceed the cost of the
+data transfer.
+
+
+        5.3.2 DISTRIBUTION OF MODIFIED SOFTWARE
+
+When the Licensee makes a Contribution to the Software, the terms and
+conditions for the distribution of the resulting Modified Software
+become subject to all the provisions of this Agreement.
+
+The Licensee is authorized to distribute the Modified Software, in
+source code or object code form, provided that said distribution
+complies with all the provisions of the Agreement and is accompanied by:
+
+ 1. a copy of the Agreement,
+
+ 2. a notice relating to the limitation of both the Licensor's warranty
+    and liability as set forth in Articles 8 and 9,
+
+and, in the event that only the object code of the Modified Software is
+redistributed,
+
+ 3. a note stating the conditions of effective access to the full source
+    code of the Modified Software for a period of at least three years
+    from the distribution of the Modified Software, it being understood
+    that the additional acquisition cost of the source code shall not
+    exceed the cost of the data transfer.
+
+
+        5.3.3 DISTRIBUTION OF EXTERNAL MODULES
+
+When the Licensee has developed an External Module, the terms and
+conditions of this Agreement do not apply to said External Module, that
+may be distributed under a separate license agreement.
+
+
+        5.3.4 COMPATIBILITY WITH OTHER LICENSES
+
+The Licensee can include a code that is subject to the provisions of one
+of the versions of the GNU GPL, GNU Affero GPL and/or EUPL in the
+Modified or unmodified Software, and distribute that entire code under
+the terms of the same version of the GNU GPL, GNU Affero GPL and/or EUPL.
+
+The Licensee can include the Modified or unmodified Software in a code
+that is subject to the provisions of one of the versions of the GNU GPL,
+GNU Affero GPL and/or EUPL and distribute that entire code under the
+terms of the same version of the GNU GPL, GNU Affero GPL and/or EUPL.
+
+
+    Article 6 - INTELLECTUAL PROPERTY
+
+
+      6.1 OVER THE INITIAL SOFTWARE
+
+The Holder owns the economic rights over the Initial Software. Any or
+all use of the Initial Software is subject to compliance with the terms
+and conditions under which the Holder has elected to distribute its work
+and no one shall be entitled to modify the terms and conditions for the
+distribution of said Initial Software.
+
+The Holder undertakes that the Initial Software will remain ruled at
+least by this Agreement, for the duration set forth in Article 4.2 <#term>.
+
+
+      6.2 OVER THE CONTRIBUTIONS
+
+The Licensee who develops a Contribution is the owner of the
+intellectual property rights over this Contribution as defined by
+applicable law.
+
+
+      6.3 OVER THE EXTERNAL MODULES
+
+The Licensee who develops an External Module is the owner of the
+intellectual property rights over this External Module as defined by
+applicable law and is free to choose the type of agreement that shall
+govern its distribution.
+
+
+      6.4 JOINT PROVISIONS
+
+The Licensee expressly undertakes:
+
+ 1. not to remove, or modify, in any manner, the intellectual property
+    notices attached to the Software;
+
+ 2. to reproduce said notices, in an identical manner, in the copies of
+    the Software modified or not.
+
+The Licensee undertakes not to directly or indirectly infringe the
+intellectual property rights on the Software of the Holder and/or
+Contributors, and to take, where applicable, vis-à-vis its staff, any
+and all measures required to ensure respect of said intellectual
+property rights of the Holder and/or Contributors.
+
+
+    Article 7 - RELATED SERVICES
+
+7.1 Under no circumstances shall the Agreement oblige the Licensor to
+provide technical assistance or maintenance services for the Software.
+
+However, the Licensor is entitled to offer this type of services. The
+terms and conditions of such technical assistance, and/or such
+maintenance, shall be set forth in a separate instrument. Only the
+Licensor offering said maintenance and/or technical assistance services
+shall incur liability therefor.
+
+7.2 Similarly, any Licensor is entitled to offer to its licensees, under
+its sole responsibility, a warranty, that shall only be binding upon
+itself, for the redistribution of the Software and/or the Modified
+Software, under terms and conditions that it is free to decide. Said
+warranty, and the financial terms and conditions of its application,
+shall be subject of a separate instrument executed between the Licensor
+and the Licensee.
+
+
+    Article 8 - LIABILITY
+
+8.1 Subject to the provisions of Article 8.2, the Licensee shall be
+entitled to claim compensation for any direct loss it may have suffered
+from the Software as a result of a fault on the part of the relevant
+Licensor, subject to providing evidence thereof.
+
+8.2 The Licensor's liability is limited to the commitments made under
+this Agreement and shall not be incurred as a result of in particular:
+(i) loss due the Licensee's total or partial failure to fulfill its
+obligations, (ii) direct or consequential loss that is suffered by the
+Licensee due to the use or performance of the Software, and (iii) more
+generally, any consequential loss. In particular the Parties expressly
+agree that any or all pecuniary or business loss (i.e. loss of data,
+loss of profits, operating loss, loss of customers or orders,
+opportunity cost, any disturbance to business activities) or any or all
+legal proceedings instituted against the Licensee by a third party,
+shall constitute consequential loss and shall not provide entitlement to
+any or all compensation from the Licensor.
+
+
+    Article 9 - WARRANTY
+
+9.1 The Licensee acknowledges that the scientific and technical
+state-of-the-art when the Software was distributed did not enable all
+possible uses to be tested and verified, nor for the presence of
+possible defects to be detected. In this respect, the Licensee's
+attention has been drawn to the risks associated with loading, using,
+modifying and/or developing and reproducing the Software which are
+reserved for experienced users.
+
+The Licensee shall be responsible for verifying, by any or all means,
+the suitability of the product for its requirements, its good working
+order, and for ensuring that it shall not cause damage to either persons
+or properties.
+
+9.2 The Licensor hereby represents, in good faith, that it is entitled
+to grant all the rights over the Software (including in particular the
+rights set forth in Article 5 <#scope>).
+
+9.3 The Licensee acknowledges that the Software is supplied "as is" by
+the Licensor without any other express or tacit warranty, other than
+that provided for in Article 9.2 <#good-faith> and, in particular,
+without any warranty as to its commercial value, its secured, safe,
+innovative or relevant nature.
+
+Specifically, the Licensor does not warrant that the Software is free
+from any error, that it will operate without interruption, that it will
+be compatible with the Licensee's own equipment and software
+configuration, nor that it will meet the Licensee's requirements.
+
+9.4 The Licensor does not either expressly or tacitly warrant that the
+Software does not infringe any third party intellectual property right
+relating to a patent, software or any other property right. Therefore,
+the Licensor disclaims any and all liability towards the Licensee
+arising out of any or all proceedings for infringement that may be
+instituted in respect of the use, modification and redistribution of the
+Software. Nevertheless, should such proceedings be instituted against
+the Licensee, the Licensor shall provide it with technical and legal
+expertise for its defense. Such technical and legal expertise shall be
+decided on a case-by-case basis between the relevant Licensor and the
+Licensee pursuant to a memorandum of understanding. The Licensor
+disclaims any and all liability as regards the Licensee's use of the
+name of the Software. No warranty is given as regards the existence of
+prior rights over the name of the Software or as regards the existence
+of a trademark.
+
+
+    Article 10 - TERMINATION
+
+10.1 In the event of a breach by the Licensee of its obligations
+hereunder, the Licensor may automatically terminate this Agreement
+thirty (30) days after notice has been sent to the Licensee and has
+remained ineffective.
+
+10.2 A Licensee whose Agreement is terminated shall no longer be
+authorized to use, modify or distribute the Software. However, any
+licenses that it may have granted prior to termination of the Agreement
+shall remain valid subject to their having been granted in compliance
+with the terms and conditions hereof.
+
+
+    Article 11 - MISCELLANEOUS
+
+
+      11.1 EXCUSABLE EVENTS
+
+Neither Party shall be liable for any or all delay, or failure to
+perform the Agreement, that may be attributable to an event of force
+majeure, an act of God or an outside cause, such as defective
+functioning or interruptions of the electricity or telecommunications
+networks, network paralysis following a virus attack, intervention by
+government authorities, natural disasters, water damage, earthquakes,
+fire, explosions, strikes and labor unrest, war, etc.
+
+11.2 Any failure by either Party, on one or more occasions, to invoke
+one or more of the provisions hereof, shall under no circumstances be
+interpreted as being a waiver by the interested Party of its right to
+invoke said provision(s) subsequently.
+
+11.3 The Agreement cancels and replaces any or all previous agreements,
+whether written or oral, between the Parties and having the same
+purpose, and constitutes the entirety of the agreement between said
+Parties concerning said purpose. No supplement or modification to the
+terms and conditions hereof shall be effective as between the Parties
+unless it is made in writing and signed by their duly authorized
+representatives.
+
+11.4 In the event that one or more of the provisions hereof were to
+conflict with a current or future applicable act or legislative text,
+said act or legislative text shall prevail, and the Parties shall make
+the necessary amendments so as to comply with said act or legislative
+text. All other provisions shall remain effective. Similarly, invalidity
+of a provision of the Agreement, for any reason whatsoever, shall not
+cause the Agreement as a whole to be invalid.
+
+
+      11.5 LANGUAGE
+
+The Agreement is drafted in both French and English and both versions
+are deemed authentic.
+
+
+    Article 12 - NEW VERSIONS OF THE AGREEMENT
+
+12.1 Any person is authorized to duplicate and distribute copies of this
+Agreement.
+
+12.2 So as to ensure coherence, the wording of this Agreement is
+protected and may only be modified by the authors of the License, who
+reserve the right to periodically publish updates or new versions of the
+Agreement, each with a separate number. These subsequent versions may
+address new issues encountered by Free Software.
+
+12.3 Any Software distributed under a given version of the Agreement may
+only be subsequently distributed under the same version of the Agreement
+or a subsequent version, subject to the provisions of Article 5.3.4
+<#compatibility>.
+
+
+    Article 13 - GOVERNING LAW AND JURISDICTION
+
+13.1 The Agreement is governed by French law. The Parties agree to
+endeavor to seek an amicable solution to any disagreements or disputes
+that may arise during the performance of the Agreement.
+
+13.2 Failing an amicable solution within two (2) months as from their
+occurrence, and unless emergency proceedings are necessary, the
+disagreements or disputes shall be referred to the Paris Courts having
+jurisdiction, by the more diligent Party.

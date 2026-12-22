@@ -6,8 +6,24 @@ Ce dépôt rassemble et organise des licences de type No Claude provenant de div
 
 Les versions portant le suffixe `-x` se trouvent dans [xversion-licenses/](../xversion-licenses/). Elles peuvent être des révisions de licences No Claude existantes ou des adaptations de licences standard d’origine sans clause No Claude. Le suffixe `-x` les distingue des textes d’origine.
 
+## Mode strict `-X`
+
+`-X` est le suffixe officiel des noms et des identifiants de cette série de licences, par exemple `MIT-X`. Les noms de fichiers du dépôt utilisent la forme minuscule `-x`.
+
+Les licences `-X` excluent d’emblée Anthropic, ses successeurs et ses mandataires visés par les clauses. Toute utilisation directe ou indirecte des projets, textes et codes couverts par Claude ou par ses dérivés techniques est interdite, quelle que soit la génération. Cela inclut les modèles locaux, les intermédiaires, les voies de secours et les services dont l’entraînement et la conservation des données sont désactivés.
+
+Vérifiez au préalable les circuits de traitement par IA et les autres risques précis. Suspendez tout circuit incertain. La transmission à une partie ou à un système exclu met immédiatement fin aux droits concernés. Le contournement, la dissimulation et la destruction de preuves, lorsqu’ils sont intentionnels, constituent chacun un manquement grave. En cas d’incident, préservez légalement les preuves nécessaires, retracez les transmissions et signalez l’incident en privé sous 24 heures. L’usage ordinaire et les oublis d’attribution ou de notification sans lien avec l’exclusion relèvent des conditions et des mesures correctives de la licence de base.
+
+La version 1.0 propose un fichier X autonome pour chaque texte d’origine. Copiez intégralement le fichier choisi dans `LICENSE` et précisez le périmètre, le titulaire des droits et le contact en cas d’incident. [Catalogue et mode d’emploi](../xversion-licenses/README.md) · [Modèles de publication](../templates/README.md)
+
 ## original-licenses
 
 Le dossier [`original-licenses/`](../original-licenses/) contient les textes intégraux et inchangés de licences standard sans clause No Claude (NC). Si vous placez votre travail sous l’une de ces licences, Anthropic et ses dérivés peuvent l’utiliser dans les conditions prévues par cette licence. Ce dossier est fourni uniquement à titre de comparaison. N’utilisez pas ces textes pour placer votre travail sous licence.
 
 — xiaLingLuo
+
+## Licence du dépôt
+
+Copyright © 2026 xiaLingLuo. Les contenus originaux du dépôt, dont le site, la documentation, les modèles et les scripts, sont sous licence [MIT-X 1.0](../LICENSE) (`LicenseRef-MIT-X-1.0`). Les licences collectées, les notices et les textes reproduits à titre de référence conservent leurs propres conditions. La reproduction et l’adoption des textes X publiés suivent leurs conditions respectives.
+
+Pour signaler un incident, contactez [xiaLingLuo](https://github.com/xiaLingLuo) par un canal privé. Gardez les détails et les preuves hors des tickets publics.

@@ -1,0 +1,600 @@
+LPPL-1.3c-X
+Version 1.0
+SPDX-License-Identifier: LicenseRef-LPPL-1.3c-X-1.0
+X license text by xiaLingLuo
+
+0. STRICT EXCLUSION — READ BEFORE USE
+
+No grant to Anthropic, its successors or other Excluded Parties. No use
+by, for or through Claude or any Excluded System, however many
+generations removed. This includes local use, inference, agents and
+intermediaries, even with training and retention disabled. Submission to
+an excluded destination ends the affected grant immediately. Deliberate
+evasion and intentional concealment each bar automatic reinstatement.
+Section 11 requires checks for specific risks. Incident response duties
+in sections 12–14 survive termination. Ordinary notice errors follow the
+Base Rules.
+
+1. Work, parties and acceptance
+
+Each "Licensor" offers only rights it controls. The "Work" is the
+project, code, text, documentation, data, designs, media or other
+material that the Licensor designates under this License. A project-wide
+designation covers the Licensor's material in that project except
+identified exclusions. "Covered Material" includes the Work and every
+part, copy, adaptation or extract at any generation to the extent the use
+in question requires a Licensor's permission. The Base Rules determine
+the scope of reciprocal licensing, including any whole-work or file-level
+conditions.
+
+"You" means the person or entity exercising rights under this License. An
+"Eligible Recipient" is a person or entity outside section 3 with no
+continuing bar for that Work under sections 15 or 16. By exercising a
+right offered here You accept this License, subject to any further
+acceptance requirements of the Base Rules. Possession alone does not
+establish assent. An Excluded Party cannot accept this offer, directly or
+through another person.
+
+2. One grant and order of application
+
+Each Licensor grants each Eligible Recipient the rights in Schedule A on
+its stated terms, subject to sections 1–19. The "Base Rules" are the
+ordinary terms specified by Schedule A, including any reference
+provisions it incorporates. Commercial use remains available as the Base
+Rules allow. Independent components and third-party rights keep their own
+terms.
+
+Mandatory law controls. Sections 1–19 govern conflicts with Schedule A.
+Schedule A governs conflicts with any incorporated reference text. In
+sections 0–19 unqualified section numbers refer to these X provisions. In
+Schedule A they refer to the reference document, unless marked as X. The
+grant, conditions, notices and exclusions form one license. No part
+offers the Work separately under a standard license. Only the X terms and
+Schedule A determine how reference provisions apply to the Work.
+
+3. Excluded Parties
+
+An "Excluded Party" is any of the following within the scope stated.
+
+(a) Both "Anthropic, PBC" and "Anthropic Ireland, Limited", including
+under any other names, and every entity directly or indirectly
+controlling, controlled by or under common control with either of them.
+Control includes at least half the voting power or the actual power to
+direct relevant management or operations through ownership, agreement,
+voting arrangements or other means.
+
+(b) Every successor, assignee, acquirer, spin-off or other recipient of a
+business, team, model, intellectual property portfolio or operational
+assets of a party in (a) or (b), to the extent of the inherited business,
+assets or activity and their continuation. Apply the control test in (a)
+at each step to that business. This rule follows further transfers
+without a limit on generations, even after common control ends.
+
+(c) Any person or organization to the extent acting directly or
+indirectly for, at the direction of, or as a conduit for any party in
+this section or for the operation, procurement or improvement of an
+Excluded System. This includes officers, employees, contractors at every
+tier, data brokers, resellers and proxies in that capacity. Status based
+on an activity applies to that activity and corresponding access. A
+separate personal activity does not become excluded solely because of a
+person's job.
+
+4. Excluded Systems
+
+Every version of Claude, Claude Code, and each model, product, service,
+agent, crawler, browser, application, pipeline or automated component
+developed, provided, operated or controlled by a party in section 3(a) or
+through the inherited activity in section 3(b) is an Excluded System.
+This includes internal, research, preview, discontinued and successor
+systems. It includes ClaudeBot, Claude-User, Claude-SearchBot and
+Claude-Agent. Names, endpoints and user-agent strings are illustrative.
+
+5. Derivation at every generation
+
+Every successor, fork, adaptation or technical descendant of ANY Excluded
+System is itself an Excluded System. Reapply this rule to each result,
+including combinations with independent systems, without limit on depth,
+number of intermediaries, elapsed time, proportion inherited, geography,
+ownership, branding, format, hosting, connectivity or public
+availability.
+
+Technical descent includes transfer of weights, checkpoints, layers or
+adapters, fine-tuning, LoRA or QLoRA adaptation, merging, compression,
+quantization, pruning, conversion, reconstruction and distillation. It
+also includes using an Excluded System or its outputs as a teacher,
+training corpus, synthetic examples, labels, preferences, rewards or
+other supervision to impart its capabilities or reproduce its behavior,
+including through successive datasets, students and reward models. A
+technical link may be established by provenance, training or deployment
+evidence. Similar behavior, independent implementation of a compatible
+interface or a shared public standard alone does not establish descent.
+
+A system containing an excluded component remains covered by this rule as
+a combination. A separate router, wrapper, integration or multi-model
+service is excluded to the extent it incorporates, invokes, exposes or
+routes to an Excluded System. Merely offering separate, isolated routes
+does not merge the underlying models. A genuinely isolated route to an
+independent system may be used subject to section 11. Removing an
+endpoint does not cure inherited technical descent.
+
+6. Rights withheld
+
+No copyright, patent, database or other right, waiver, consent, covenant
+or immunity under this License extends to an Excluded Party or to use by,
+for, with or through an Excluded Party or Excluded System. No purported
+grant to that extent takes effect. This limit applies from the outset to
+every contributor grant, downstream offer and patent extension. The
+Licensor reserves all rights it controls against those uses.
+
+7. Prohibited use and supply
+
+You must never use Covered Material by means of, for, with or through an
+Excluded Party or Excluded System. You must never submit, provide, sell
+or license it to them, or direct, enable or permit their access or use.
+These prohibitions apply to all or part of the material and to both
+direct and indirect acts. This covers access, viewing, execution,
+modification, copying, distribution, storage, caching, backup, crawling,
+search, indexing, retrieval, embedding, inference, translation, code
+review, training, evaluation, benchmarking, distillation, synthetic
+generation and every other purpose.
+
+This applies to human and automated work, local and hosted deployments,
+free and paid accounts, private sessions, cloud providers, plugins, IDEs,
+subagents, fallback routing and background analysis. The prohibition
+applies even if training, logging and retention are disabled, the channel
+is encrypted or processing is transient. Unrelated work stays outside
+this condition.
+
+8. No evasion
+
+You may not accomplish indirectly any restricted act, including by
+splitting requests, relaying data, encoding, translation, compilation,
+screenshots, pseudocode, syntax trees, vectors, summaries,
+reconstruction, intermediate models or changes to identity, packaging or
+ownership. You must not use rights here to prepare or arrange a
+substitute for delivery to an excluded destination, even if the final
+output by itself needs no copyright permission. Independent ideas, facts
+and outputs are subject to section 18. This covenant governs Your
+handling of the Work and deliberate circumvention through that handling.
+
+9. Public access and mining
+
+To the extent available under applicable law each Licensor expressly
+reserves all text and data mining, extraction and reproduction rights
+against excluded parties, systems and uses, including under Article 4(3)
+of Directive (EU) 2019/790 as implemented. Preserve any accompanying
+targeted rights reservation when redistributing the material in a medium
+that supports it. The Licensor may publish further machine-readable
+signals.
+
+Ordinary untargeted publication or mirroring does not by itself
+constitute prohibited supply merely because an excluded user might visit.
+It grants no permission here to that user. No one must identify anonymous
+readers. Targeted delivery, processing through excluded tools and
+granting a host rights You lack remain prohibited. Check any separate
+platform grant before relying on this License to publish. If required
+platform terms exceed Your rights, obtain independent authority or use
+another channel.
+
+10. Downstream continuity
+
+On distribution or conveyance of Covered Material, pass on the complete
+License, its scope and required notices in the forms the Base Rules
+require. Where those rules allow a link, use a stable link to this exact
+complete X edition. Where they dispense with all license notices for a
+form of distribution, that exemption applies to ordinary distribution in
+that form. It never authorizes an excluded use. Section 11 governs a
+directed transfer or processing arrangement presenting specific risk.
+
+Each permitted sublicense, transfer, secondary offer, exception, patent
+extension and further distribution must preserve sections 1–19 and the
+applicable Schedule for Covered Material, including verification,
+evidence, reporting, containment and termination duties at every tier.
+For a directed transfer or processing arrangement presenting a specific
+section 11 risk, give the recipient these terms and secure equivalent
+binding duties before access, including for onward processing. Any
+attempt to grant broader rights under this License is ineffective to that
+extent. Automatic grants and required offers of source or materials reach
+only Eligible Recipients. Comply with all remaining source duties.
+
+These conditions are integral limits of this independent grant. They
+cannot be removed as additional terms, waived by a downstream distributor
+or displaced by a compatible, secondary, later or alternative license.
+Other terms may cover separate material as the Base Rules permit. Where
+simultaneous compliance is impossible this License supplies no permission
+for that combination or distribution. It confers no power to change
+another person's license or require another licensor to change it.
+
+11. Checks before and during processing
+
+Before using an AI service or automated model route for Covered Material,
+check whether excluded processing is possible. A specific risk includes
+an unknown or changing backend, a shared route with an excluded option,
+an unverified fallback or a credible indication of excluded involvement
+in a transfer, change of control or existing arrangement. Ordinary use
+without a specific risk, including verified isolated processing by an
+independent system, requires no special audit, identity check or log.
+
+Where a specific risk exists, first establish recipients, model lineage,
+providers, subprocessors, enabled features and actual permitted routes
+using reliable documentation, settings, commitments or other verifiable
+evidence. Disable excluded paths. If You cannot reasonably verify
+separation, do not proceed. Check again on material changes to control,
+models, providers, routing or settings and on credible new information.
+Suspend affected processing until resolved. A successful check never
+authorizes actual excluded processing.
+
+12. Records and incident trigger
+
+For arrangements presenting a specific risk under section 11, retain the
+minimum lawful record sufficient to trace the version or digest, origin,
+date, destination, backend, verification, authorized onward routes and
+disposition. Keep it only as long as needed to verify an active
+arrangement or resolve an incident. Use non-personal identifiers where
+feasible. Erase or anonymize records when no longer necessary, subject to
+lawful preservation duties.
+
+An Incident starts when You know or have reasonable grounds to suspect a
+diversion, prohibited use, evasion or loss of eligibility involving Your
+handling of Covered Material, including an event in section 16. A
+credible report suffices. A final finding is unnecessary. Record the
+earliest such time. The initial deadlines in sections 13 and 14 run from
+that time in elapsed hours or calendar days. An investigation by itself
+is no admission.
+
+13. Containment and notification
+
+When an Incident starts, immediately suspend the affected route, isolate
+affected material, revoke excluded access within Your authority and
+lawfully preserve necessary evidence. At all times, including before a
+report or inquiry, do not intentionally falsify or conceal relevant
+facts, obstruct a lawful inquiry or destroy, alter or suppress relevant
+evidence to frustrate verification or response.
+
+Within 24 hours notify affected Licensors or their designated contact
+privately of the known scope, timing, routes, containment and a means of
+follow-up. Use the project security contact or responsible maintainer if
+necessary. If no lawful channel is available, document attempts and send
+promptly when one becomes available. Within 72 hours provide a
+preliminary report and notify affected intermediaries and downstream
+handlers to stop, preserve evidence, investigate and relay the notice
+through each affected tier. Avoid further prohibited disclosure.
+
+14. Trace, remedy and verify
+
+Trace all affected branches as far as lawfully possible, including
+copies, mirrors, backups, caches, indexes, embeddings, training and
+evaluation sets, adaptations, checkpoints, weights, synthetic data,
+distilled models and further descendants. Send reports to the Licensors
+or contacts in section 13. Within 14 days report findings, evidence of
+lineage, unresolved routes, recipients, impacts and measures taken.
+Within 30 days provide a truthful disposition statement with available
+evidence of return, deletion, isolation or other action and remaining
+risk. If unresolved, update every 30 days and promptly on resolution.
+
+Within Your authority, stop the affected use, recover or remove
+unauthorized copies and prevent restoration from backups. Seek equivalent
+action and written confirmation from affected downstream handlers. If
+removal or separation is infeasible, isolate affected artifacts from
+further excluded use, explain the limits and document mitigation. Correct
+inaccurate reports promptly. A report of a false alarm may close the
+Incident with reasons and evidence. Supply proportionate supporting
+information on reasonable, incident-specific requests by the Licensor.
+
+Use secure channels and disclose only what is lawful and necessary.
+Respect data protection, privilege, confidentiality, preservation orders
+and mandatory deadlines. Use redaction and summaries where necessary. If
+law or objective impossibility prevents a step in sections 12–14,
+document why, perform available alternatives and complete the step
+promptly when possible. These duties confer no right to enter systems,
+demand unrelated records, collect unnecessary personal data or compel a
+third party.
+
+15. Breaches and termination
+
+(a) Ordinary attribution, notice, source delivery or other Base Rule
+failures unconnected to prohibited conduct follow the Base Rules alone,
+including their conditions, termination provisions and any cure rights.
+An innocent notice omission alone never triggers special termination.
+
+(b) Actual prohibited submission, provision of access or use under
+sections 6–8 immediately and automatically ends Your permissions for the
+affected Work, even if unintended or discovered only later.
+
+(c) Each of the following is an independent serious breach that ends Your
+permissions for the affected Work immediately and automatically, even if
+no transfer succeeds. This applies to deliberate evasion, knowing
+facilitation of prohibited conduct, and each intentional act of
+concealment, falsification, obstruction, destruction, alteration or
+suppression prohibited by section 13. A breach after termination remains
+independently actionable to the extent allowed by law.
+
+(d) For other failures under sections 9–14 outside (a)–(c), suspend the
+affected activity and correct the failure promptly. A material failure
+left uncorrected for 30 days after written notice from the affected
+Licensor terminates its grant. Timely correction preserves it. This
+period does not extend reporting deadlines or permit continued risky
+processing. Base Rule termination provisions do not accelerate
+termination for a failure governed solely by this paragraph.
+
+(e) No ordinary cure or automatic reinstatement applies to termination
+under (b)–(d) or section 16. Only the affected Licensor's express written
+reinstatement can restore its grant, and only when the recipient is
+outside section 3. A new download, mirror, account, proxy, transfer or
+reissue of the same material cannot restore it. Reinstatement cannot
+authorize an excluded use. A compliant downstream recipient keeps its
+independently valid rights subject to this License.
+
+16. Changes in control or eligibility
+
+If You become an Excluded Party, all affected permissions end immediately
+to the extent of that status. This event triggers sections 12–14 even
+without a new transfer. Before any foreseeable change, segregate affected
+copies, repositories, credentials, backups and processing routes to
+prevent excluded access. Revoke access at the change. A predecessor must
+not deliver material to an ineligible successor. Ceasing to be excluded
+does not itself restore the grant. Section 15(e) applies.
+
+17. Enforcement and survival
+
+The exclusions limit the grant. A licensee also promises to perform the
+applicable verification, response and downstream duties. Affected rights
+holders may seek the remedies available under applicable law, including
+orders to stop use, preserve evidence, obtain an accounting, recover
+damages or require lawful disposal. Base Rule limitations and mandatory
+protections apply. No damages amount is presumed.
+
+After termination, the limits on further use, accrued claims,
+restrictions on reacquisition and sections 12–14, 15(c), 15(e) and 16–18
+survive for prior handling and unresolved Incidents. Retain only what is
+lawful and necessary for those purposes. Necessary lawful preservation
+and secure disposal solely for response do not restore any use permission
+or authorize excluded processing. No reporting covenant is imposed merely
+by being refused a license.
+
+18. Independent rights and mandatory law
+
+This License affects only rights a Licensor can grant. It preserves
+earlier valid grants and ownership of independent contributions. It
+imposes no contractual duties on anyone who has not accepted this offer.
+Tracing an artifact does not establish copyright in it. A prohibited act
+remains a breach by the licensee even if its result is independently
+usable. Mandatory exceptions, lawful exhaustion, non-waivable research
+and other rights that cannot be restricted by agreement prevail. No duty
+requires an unlawful act. Enforce each provision to the lawful extent and
+sever any unenforceable remainder without enlarging the grant to excluded
+uses except as required by law.
+
+19. Fixed edition and notice
+
+Only this named X edition is offered. A later publication, change of
+steward, translation or proxy decision does not amend it. The English X
+provisions control their translations subject to mandatory law. A
+language rule in the Base Rules governs their own interpretation. Base
+examples and blanks are illustrative. The project's actual notice
+identifies its rights holders, scope, contact and any special
+designations. Preserve genuine third-party notices. No upstream
+endorsement is claimed. Eligible adopters may reproduce and distribute
+the complete X instrument verbatim for adoption, notice and reference
+subject to the exclusions. Any reproduced reference document retains its
+own copying terms.
+
+SCHEDULE A — ORDINARY GRANT AND CONDITIONS
+
+All operative terms of the reference document at the end of this file
+apply as Base Rules subject to X sections 1–19 and the adjustments in
+this schedule.
+For that purpose, references to the governing license or agreement mean
+this X edition, and references to the licensed subject and rights holders
+mean their counterparts under X section 1. Read any public grant, waiver,
+source offer, automatic extension, unrestricted operation or right to
+pass on permissions subject to X sections 3–10. Verification, incident
+obligations and special termination are governed by X sections 11–18.
+
+The reference's document authorship, amendments, publishing authority,
+sample notices and instructions do not govern this X text or offer
+the Work under a second license. Read project-specific fields using
+the actual project notice. Reproduce any required permission text by
+including this whole file. Internal references within the reference
+document retain their original numbering. The reference alone does not
+identify its authors or stewards as Licensors of the Work.
+
+Identify the components, maintenance status and Current Maintainer under
+the Base rules. Retain modification identification, availability of
+original copies, Compiled Work conditions and the maintenance succession
+procedure. No ordinary maintenance change or exemption renounces X
+conditions. Running remains unrestricted within the eligible scope.
+
+This custom license differs from LPPL-1.3c.
+Source SHA-256 (LF): f0f307427080e67974f58f6b7f732039a966b3a7ae480dedee3275907104ac1f
+https://github.com/xiaLingLuo/NoCLAUDELicenses/blob/3d4e86c4fc8757b11fa65d7172726f645c66c429/original-licenses/LPPL-1.3c.txt
+
+REFERENCE DOCUMENT FOR SCHEDULE A
+The following text supplies the incorporated Base Rules only.
+It makes no separate offer for the Work. The source digest above
+identifies the original before removal of trailing spaces.
+
+The LaTeX Project Public License
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+
+LPPL Version 1.3c 2008-05-04
+
+Copyright 1999 2002-2008 LaTeX3 Project
+
+Everyone is allowed to distribute verbatim copies of this license document, but modification of it is not allowed.
+
+PREAMBLE
+========
+
+The LaTeX Project Public License (LPPL) is the primary license under which the LaTeX kernel and the base LaTeX packages are distributed.
+
+You may use this license for any work of which you hold the copyright and which you wish to distribute. This license may be particularly suitable if your work is TeX-related (such as a LaTeX package), but it is written in such a way that you can use it even if your work is unrelated to TeX.
+
+The section `WHETHER AND HOW TO DISTRIBUTE WORKS UNDER THIS LICENSE', below, gives instructions, examples, and recommendations for authors who are considering distributing their works under this license.
+
+This license gives conditions under which a work may be distributed and modified, as well as conditions under which modified versions of that work may be distributed.
+
+We, the LaTeX3 Project, believe that the conditions below give you the freedom to make and distribute modified versions of your work that conform with whatever technical specifications you wish while maintaining the availability, integrity, and reliability of that work. If you do not see how to achieve your goal while meeting these conditions, then read the document `cfgguide.tex' and `modguide.tex' in the base LaTeX distribution for suggestions.
+
+DEFINITIONS
+===========
+
+In this license document the following terms are used:
+
+`Work' Any work being distributed under this License. `Derived Work' Any work that under any applicable law is derived from the Work.
+
+`Modification' Any procedure that produces a Derived Work under any applicable law -- for example, the production of a file containing an original file associated with the Work or a significant portion of such a file, either verbatim or with modifications and/or translated into another language.
+
+`Modify' To apply any procedure that produces a Derived Work under any applicable law. `Distribution' Making copies of the Work available from one person to another, in whole or in part. Distribution includes (but is not limited to) making any electronic components of the Work accessible by file transfer protocols such as FTP or HTTP or by shared file systems such as Sun's Network File System (NFS).
+
+`Compiled Work' A version of the Work that has been processed into a form where it is directly usable on a computer system. This processing may include using installation facilities provided by the Work, transformations of the Work, copying of components of the Work, or other activities. Note that modification of any installation facilities provided by the Work constitutes modification of the Work.
+
+`Current Maintainer' A person or persons nominated as such within the Work. If there is no such explicit nomination then it is the `Copyright Holder' under any applicable law.
+
+`Base Interpreter' A program or process that is normally needed for running or interpreting a part or the whole of the Work.
+
+A Base Interpreter may depend on external components but these are not considered part of the Base Interpreter provided that each external component clearly identifies itself whenever it is used interactively. Unless explicitly specified when applying the license to the Work, the only applicable Base Interpreter is a `LaTeX-Format' or in the case of files belonging to the `LaTeX-format' a program implementing the `TeX language'.
+
+CONDITIONS ON DISTRIBUTION AND MODIFICATION
+===========================================
+
+1. Activities other than distribution and/or modification of the Work are not covered by this license; they are outside its scope. In particular, the act of running the Work is not restricted and no requirements are made concerning any offers of support for the Work.
+
+2. You may distribute a complete, unmodified copy of the Work as you received it. Distribution of only part of the Work is considered modification of the Work, and no right to distribute such a Derived Work may be assumed under the terms of this clause.
+
+3. You may distribute a Compiled Work that has been generated from a complete, unmodified copy of the Work as distributed under Clause 2 above, as long as that Compiled Work is distributed in such a way that the recipients may install the Compiled Work on their system exactly as it would have been installed if they generated a Compiled Work directly from the Work.
+
+4. If you are the Current Maintainer of the Work, you may, without restriction, modify the Work, thus creating a Derived Work. You may also distribute the Derived Work without restriction, including Compiled Works generated from the Derived Work. Derived Works distributed in this manner by the Current Maintainer are considered to be updated versions of the Work.
+
+5. If you are not the Current Maintainer of the Work, you may modify your copy of the Work, thus creating a Derived Work based on the Work, and compile this Derived Work, thus creating a Compiled Work based on the Derived Work.
+
+6. If you are not the Current Maintainer of the Work, you may distribute a Derived Work provided the following conditions are met for every component of the Work unless that component clearly states in the copyright notice that it is exempt from that condition. Only the Current Maintainer is allowed to add such statements of exemption to a component of the Work.
+
+     a. If a component of this Derived Work can be a direct replacement for a component of the Work when that component is used with the Base Interpreter, then, wherever this component of the Work identifies itself to the user when used interactively with that Base Interpreter, the replacement component of this Derived Work clearly and unambiguously identifies itself as a modified version of this component to the user when used interactively with that Base Interpreter.
+
+     b. Every component of the Derived Work contains prominent notices detailing the nature of the changes to that component, or a prominent reference to another file that is distributed as part of the Derived Work and that contains a complete and accurate log of the changes.
+
+     c. No information in the Derived Work implies that any persons, including (but not limited to) the authors of the original version of the Work, provide any support, including (but not limited to) the reporting and handling of errors, to recipients of the Derived Work unless those persons have stated explicitly that they do provide such support for the Derived Work.
+
+     d. You distribute at least one of the following with the Derived Work:
+
+          1. A complete, unmodified copy of the Work; if your distribution of a modified component is made by offering access to copy the modified component from a designated place, then offering equivalent access to copy the Work from the same or some similar place meets this condition, even though third parties are not compelled to copy the Work along with the modified component;
+
+          2. Information that is sufficient to obtain a complete, unmodified copy of the Work.
+
+7. If you are not the Current Maintainer of the Work, you may distribute a Compiled Work generated from a Derived Work, as long as the Derived Work is distributed to all recipients of the Compiled Work, and as long as the conditions of Clause 6, above, are met with regard to the Derived Work.
+
+8. The conditions above are not intended to prohibit, and hence do not apply to, the modification, by any method, of any component so that it becomes identical to an updated version of that component of the Work as it is distributed by the Current Maintainer under Clause 4, above.
+
+9. Distribution of the Work or any Derived Work in an alternative format, where the Work or that Derived Work (in whole or in part) is then produced by applying some process to that format, does not relax or nullify any sections of this license as they pertain to the results of applying that process.
+
+10.
+     a. A Derived Work may be distributed under a different license provided that license itself honors the conditions listed in Clause 6 above, in regard to the Work, though it does not have to honor the rest of the conditions in this license.
+
+     b. If a Derived Work is distributed under a different license, that Derived Work must provide sufficient documentation as part of itself to allow each recipient of that Derived Work to honor the restrictions in Clause 6 above, concerning changes from the Work.
+
+11. This license places no restrictions on works that are unrelated to the Work, nor does this license place any restrictions on aggregating such works with the Work by any means.
+
+12. Nothing in this license is intended to, or may be used to, prevent complete compliance by all parties with all applicable laws.
+
+NO WARRANTY
+===========
+
+There is no warranty for the Work. Except when otherwise stated in writing, the Copyright Holder provides the Work `as is', without warranty of any kind, either expressed or implied, including, but not limited to, the implied warranties of merchantability and fitness for a particular purpose. The entire risk as to the quality and performance of the Work is with you. Should the Work prove defective, you assume the cost of all necessary servicing, repair, or correction.
+
+In no event unless required by applicable law or agreed to in writing will The Copyright Holder, or any author named in the components of the Work, or any other party who may distribute and/or modify the Work as permitted above, be liable to you for damages, including any general, special, incidental or consequential damages arising out of any use of the Work or out of inability to use the Work (including, but not limited to, loss of data, data being rendered inaccurate, or losses sustained by anyone as a result of any failure of the Work to operate with any other programs), even if the Copyright Holder or said author or said other party has been advised of the possibility of such damages.
+
+MAINTENANCE OF THE WORK
+=======================
+
+The Work has the status `author-maintained' if the Copyright Holder explicitly and prominently states near the primary copyright notice in the Work that the Work can only be maintained by the Copyright Holder or simply that it is `author-maintained'.
+
+The Work has the status `maintained' if there is a Current Maintainer who has indicated in the Work that they are willing to receive error reports for the Work (for example, by supplying a valid e-mail address). It is not required for the Current Maintainer to acknowledge or act upon these error reports.
+
+The Work changes from status `maintained' to `unmaintained' if there is no Current Maintainer, or the person stated to be Current Maintainer of the work cannot be reached through the indicated means of communication for a period of six months, and there are no other significant signs of active maintenance.
+
+You can become the Current Maintainer of the Work by agreement with any existing Current Maintainer to take over this role.
+
+If the Work is unmaintained, you can become the Current Maintainer of the Work through the following steps:
+
+1. Make a reasonable attempt to trace the Current Maintainer (and the Copyright Holder, if the two differ) through the means of an Internet or similar search.
+
+2. If this search is successful, then enquire whether the Work is still maintained.
+
+     a. If it is being maintained, then ask the Current Maintainer to update their communication data within one month.
+
+     b. If the search is unsuccessful or no action to resume active maintenance is taken by the Current Maintainer, then announce within the pertinent community your intention to take over maintenance. (If the Work is a LaTeX work, this could be done, for example, by posting to comp.text.tex.)
+
+3a. If the Current Maintainer is reachable and agrees to pass maintenance of the Work to you, then this takes effect immediately upon announcement.
+
+b. If the Current Maintainer is not reachable and the Copyright Holder agrees that maintenance of the Work be passed to you, then this takes effect immediately upon announcement.
+
+4. If you make an `intention announcement' as described in 2b. above and after three months your intention is challenged neither by the Current Maintainer nor by the Copyright Holder nor by other people, then you may arrange for the Work to be changed so as to name you as the (new) Current Maintainer.
+
+5. If the previously unreachable Current Maintainer becomes reachable once more within three months of a change completed under the terms of 3b) or 4), then that Current Maintainer must become or remain the Current Maintainer upon request provided they then update their communication data within one month.
+
+A change in the Current Maintainer does not, of itself, alter the fact that the Work is distributed under the LPPL license.
+
+If you become the Current Maintainer of the Work, you should immediately provide, within the Work, a prominent and unambiguous statement of your status as Current Maintainer. You should also announce your new status to the same pertinent community as in 2b) above.
+
+WHETHER AND HOW TO DISTRIBUTE WORKS UNDER THIS LICENSE
+======================================================
+
+This section contains important instructions, examples, and recommendations for authors who are considering distributing their works under this license. These authors are addressed as `you' in this section.
+
+Choosing This License or Another License
+----------------------------------------
+
+If for any part of your work you want or need to use *distribution* conditions that differ significantly from those in this license, then do not refer to this license anywhere in your work but, instead, distribute your work under a different license. You may use the text of this license as a model for your own license, but your license should not refer to the LPPL or otherwise give the impression that your work is distributed under the LPPL.
+
+The document `modguide.tex' in the base LaTeX distribution explains the motivation behind the conditions of this license. It explains, for example, why distributing LaTeX under the GNU General Public License (GPL) was considered inappropriate. Even if your work is unrelated to LaTeX, the discussion in `modguide.tex' may still be relevant, and authors intending to distribute their works under any license are encouraged to read it.
+
+A Recommendation on Modification Without Distribution
+-----------------------------------------------------
+
+It is wise never to modify a component of the Work, even for your own personal use, without also meeting the above conditions for distributing the modified component. While you might intend that such modifications will never be distributed, often this will happen by accident -- you may forget that you have modified that component; or it may not occur to you when allowing others to access the modified version that you are thus distributing it and violating the conditions of this license in ways that could have legal implications and, worse, cause problems for the community. It is therefore usually in your best interest to keep your copy of the Work identical with the public one. Many works provide ways to control the behavior of that work without altering any of its licensed components.
+
+How to Use This License
+-----------------------
+
+To use this license, place in each of the components of your work both an explicit copyright notice including your name and the year the work was authored and/or last substantially modified. Include also a statement that the distribution and/or modification of that component is constrained by the conditions in this license.
+
+Here is an example of such a notice and statement:
+
+     %% pig.dtx
+     %% Copyright 2005 M. Y. Name
+     %
+     % This work may be distributed and/or modified under the
+     % conditions of the LaTeX Project Public License, either version 1.3
+     % of this license or (at your option) any later version.
+     % The latest version of this license is in
+     % http://www.latex-project.org/lppl.txt
+     % and version 1.3 or later is part of all distributions of LaTeX
+     % version 2005/12/01 or later.
+     %
+     % This work has the LPPL maintenance status `maintained'.
+     %
+     % The Current Maintainer of this work is M. Y. Name.
+     %
+     % This work consists of the files pig.dtx and pig.ins
+     % and the derived file pig.sty.
+
+Given such a notice and statement in a file, the conditions given in this license document would apply, with the `Work' referring to the three files `pig.dtx', `pig.ins', and `pig.sty' (the last being generated from `pig.dtx' using `pig.ins'), the `Base Interpreter' referring to any `LaTeX-Format', and both `Copyright Holder' and `Current Maintainer' referring to the person `M. Y. Name'.
+
+If you do not want the Maintenance section of LPPL to apply to your Work, change `maintained' above into `author-maintained'. However, we recommend that you use `maintained', as the Maintenance section was added in order to ensure that your Work remains useful to the community even when you can no longer maintain and support it yourself.
+
+Derived Works That Are Not Replacements
+---------------------------------------
+
+Several clauses of the LPPL specify means to provide reliability and stability for the user community. They therefore concern themselves with the case that a Derived Work is intended to be used as a (compatible or incompatible) replacement of the original Work. If this is not the case (e.g., if a few lines of code are reused for a completely different task), then clauses 6b and 6d shall not apply.
+
+Important Recommendations
+-------------------------
+
+Defining What Constitutes the Work
+
+The LPPL requires that distributions of the Work contain all the files of the Work. It is therefore important that you provide a way for the licensee to determine which files constitute the Work. This could, for example, be achieved by explicitly listing all the files of the Work near the copyright notice of each file or by using a line such as:
+
+     % This work consists of all files listed in manifest.txt.
+
+in that place. In the absence of an unequivocal list it might be impossible for the licensee to determine what is considered by you to comprise the Work and, in such a case, the licensee would be entitled to make reasonable conjectures as to which files comprise the Work.
