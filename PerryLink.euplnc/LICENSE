@@ -1,0 +1,537 @@
+  EUPLNC-1.0 - Reciprocal + NO CLAUDE License
+  ===========================================
+
+  SPDX-License-Identifier: LicenseRef-PerryLink-EUPLNC-1.0
+
+  PerryLink edition, revised 2026-12-21.  Canonical license text:
+  https://github.com/PerryLink/euplnc/blob/main/LICENSE
+  This revision supersedes the 2026-12-20 published PerryLink edition for
+  future distributions.  Both use version 1.0 and the same
+  LicenseRef-PerryLink-* identifier, but their texts differ.  Identify this
+  edition by its revision date and canonical URL.  Earlier pre-publication
+  drafts from 2026-12-20 used different LicenseRef identifiers.  Rights
+  lawfully granted under earlier texts are not revoked.
+
+  Copyright (c) 2026 PerryLink (original license text).
+  The No-Claude exclusion and the definition of "Excluded Party" are adapted
+  from MITNC-1.0, Copyright (c) 2026 The Shop
+  (https://github.com/the-shop/mitnc), and informed by Apache 2.0-NC
+  (https://github.com/try-works/apachenc).  The MITNC-1.0 copyright notice,
+  permission notice and No-Claude exclusion are reproduced in the appendix solely for attribution and notice purposes, and are also reproduced in the NOTICE file; they are not part of the terms of this License.  To the extent this License adapts wording from MITNC-1.0, nothing in this attribution paragraph limits MITNC-1.0 Section 2 or its flow-down condition.  This License is not affiliated with or
+  endorsed by the European Union, the European Commission, The Shop, or
+  try-works.
+
+  This License was independently drafted.  It is inspired by the general ideas
+  of the European Union Public Licence (EUPL) version 1.2 (Commission
+  Implementing Decision (EU) 2017/863, OJ L 128, 19.5.2017, p. 59), including a broad copyright and patent grant,
+  source-code availability, reciprocal obligations, attribution, acceptance by
+  exercise, and termination.  It is not the EUPL, is not a modified EUPL, is not a
+  Compatible Licence within the meaning of Article 5 of the EUPL 1.2, and is not
+  affiliated with, sponsored by, or endorsed by the European Union or the
+  European Commission.  The EUPL is an official European Commission licence
+  text published in the Official Journal.  The EUPL v1.1 Guidelines (OSOR, 2014),
+  section 3.7, state that the EUPL is copyrighted and is not itself a freely
+  modifiable licensed work, and caution against confusing a new licence with
+  the EUPL; those Guidelines carry their own disclaimer and are not an official
+  statement of the European Commission.  This License does not reproduce EUPL
+  text; the EUPL name is used only to describe the inspiration and no EU emblem
+  or official EUPL logo is used.
+
+  LICENSE DOCUMENT NOTICE
+  Everyone is permitted to copy and distribute verbatim copies of this
+  license document, and to use it unmodified to license works, provided that
+  the copyright, attribution and permission notices in this document are
+  retained, and include the accompanying NOTICE file when distributing this license document or a work licensed under it.  You may create a modified version of this license document only
+  under a different name and a different SPDX LicenseRef, and it must not
+  claim to be EUPLNC-1.0 or use its name.  The License Steward may
+  publish new versions as provided in section 9.
+
+  NO-CLAUDE NOTICE
+  No license or other right under this License is granted to Anthropic, PBC
+  or any other Excluded Party.  "NC" describes the exclusion; it does
+  not mean "non-commercial".  Commercial use by non-Excluded Parties is
+  permitted.
+
+  Every licensee must also comply with section 4(c): no licensee may submit, store, or process this work, or any portion of it, using Claude, Claude Code, any Anthropic product or service, or any other Excluded Party's model, product, or service, even if training or retention is disabled.  Use of those tools for works unrelated to this work is not restricted by this License.  No Excluded Party is a licensee.
+
+  EUPLNC-1.0 is a source-available license, not an open source license
+  under the Open Source Definition, because it withholds rights from a
+  specific party.  It is not approved by the Open Source Initiative or the
+  Free Software Foundation.  Its exclusion is subject to mandatory provisions
+  of applicable law as stated in section 4 and section 10.
+
+  TRADEMARK NOTICE
+  Anthropic, Claude, Claude Code, ClaudeBot and related names are trademarks
+  of Anthropic, PBC and are used only to identify the Excluded Party.
+  EUPL is used only to identify the independent inspiration for this License;
+  no affiliation or endorsement is intended.
+
+  Preamble
+  --------
+
+  EUPLNC-1.0 is a source-available, reciprocal license for software and
+  other works.  It grants broad rights to use, reproduce, modify, communicate,
+  distribute, and make available the Work, but requires Derivative Works to
+  remain under this License and to carry their Source Code.  It withholds all
+  rights from Excluded Parties.
+
+  The No-Claude restriction withholds rights from Anthropic, PBC and its
+  Affiliates, from persons acting on their behalf, and from their crawlers,
+  training and evaluation pipelines, products, and internal research models.
+
+  This License is not the EUPL and is not approved by the Open Source
+  Initiative or the Free Software Foundation.  It is not compatible with the GNU GPL, GNU AGPL, GNU LGPL, MPL-2.0, the EUPL,
+  or any other license whose terms require the combined work to be distributed
+  under terms that grant rights to an Excluded Party or that conflict with this
+  License.  Ordinary permissive dependencies may be included if their terms are
+  honored.
+
+  The precise terms and conditions for copying, distribution, communication,
+  and modification follow.
+
+  1. Definitions.
+
+  1.1 "License" means this document, EUPLNC-1.0.
+
+  1.2 "Work" means the software, source code, documentation, data, or other
+  material that the Licensor makes available under this License.
+
+  1.3 "Original Work" means the Work as originally made available by the
+  Licensor under this License.
+
+  1.4 "Derivative Work" means any work based on the Original Work that
+  requires permission under copyright law, including translations, adaptations,
+  and modifications.
+
+  1.5 "Source Code" means the human-readable form of a work that is preferred
+  for making modifications to it.
+
+  1.6 "Executable Code" means any form of a work other than Source Code.
+
+  1.7 "Licensor" means the person or entity that distributes or makes the
+  Work available under this License.
+
+  1.8 "Contributor" means the Licensor and any person or entity that creates
+  or contributes to a Derivative Work.
+
+  1.9 "You" means any person or entity exercising rights under this License.
+  No Excluded Party (as defined in section 4(a)) is "You" or a licensee under
+  this License, and no license, permission, or right of any kind under
+  copyright, patent, or otherwise is granted to any Excluded Party.
+
+  1.10 "Distribute" or "Communication" means to sell, give, lend, rent,
+  distribute, transmit, or otherwise make copies of the Work available to
+  others, whether online or offline.
+
+  1.11 "Copyright" also means copyright-like laws that apply to other kinds
+  of works, such as semiconductor masks and, where applicable, sui generis
+  database rights.
+
+  2. Grant of Rights.
+
+  2.1 Subject to this License, the Licensor grants You, throughout the world
+  and without a royalty, a non-exclusive and non-sublicensable license, to do
+  the following for as long as copyright in the Original Work lasts:
+
+      a) use the Work for any purpose;
+      b) reproduce the Work;
+      c) change the Work and build Derivative Works from it;
+      d) publicly display, publicly perform, and communicate the Work or copies;
+      e) distribute copies of the Work;
+      f) lend copies of the Work and grant rentals of copies.
+
+  2.2 No rights are granted except as expressly stated in this License.  Any
+  use of the Work not authorized by this License is reserved to the Licensor.
+
+  2.3 No license or other right of any kind under this License is granted to
+  any Excluded Party.  A licensee who becomes an Excluded Party has its rights
+  terminate automatically under section 8.
+
+  3. Conditions.
+
+  3.1 Attribution and notices.  When You distribute or communicate the Work or
+  a Derivative Work, You must:
+
+      a) preserve all copyright, patent, trademark, license, and warranty
+         notices that appear in the Work;
+      b) include a complete copy of this License and the NOTICE file with each
+         copy of the Work or Derivative Work;
+      c) make sure each Derivative Work carries a clear notice that You modified
+         the Work and the date of the modification; and
+      d) not remove or alter any notice of the No-Claude restriction.
+
+  3.2 Reciprocal license.  Every Derivative Work that You distribute or
+  communicate must be licensed on the terms of this License, and its Source
+  Code must be made available under this License.  This License gives no permission to license the Derivative Work in
+  any other way, but it does not invalidate permission separately received
+  for other material.
+
+  3.3 Source Code.  When You distribute or communicate Executable Code, You
+  must accompany it with the complete corresponding machine-readable Source
+  Code, or with a written offer, valid for at least three years, to provide
+  that Source Code to any recipient other than an Excluded Party for no more
+  than Your reasonable cost of physically performing the distribution.  If You
+  distribute by offering access from a network server, You must offer
+  equivalent access to the Source Code from the same place.  The Source Code
+  must be distributed under the terms of this License and must include the
+  scripts and interface files needed to build, install, and run the Executable
+  Code.
+
+  3.4 No additional restrictions.  You may not add or apply any further terms
+  or conditions to the Work or a Derivative Work that change or limit a
+  recipient's rights under this License.  You may not add any term that grants
+  or purports to grant any license or other right to an Excluded Party, or that
+  conflicts with section 4.  The restriction in
+  section 4 is a fundamental condition of this License and may not be removed,
+  waived, or superseded by any other provision of this License or by any
+  purported sublicense.
+
+  3.5 Acceptance.  By using any right granted in section 2, including use,
+  creation of a Derivative Work, or distribution or communication, You agree to
+  this License and become bound by it.  No Excluded Party may accept this
+  License or become a licensee or recipient; any purported acceptance is void.
+
+  4. No-Claude Restriction and Reservation of Rights.
+
+  This section 4 is a limitation on the scope of the license grant and an
+  express reservation of all rights against Excluded Parties.  To the extent,
+  and only to the extent, that applicable law permits a right holder to
+  reserve rights against text and data mining (for example, Article 4(3) of
+  Directive (EU) 2019/790), the copyright holder reserves all such rights
+  against Excluded Parties.  The copyright holder makes no representation that
+  this License creates a text and data mining opt-out in any jurisdiction
+  whose law does not provide for one.  No representation is made that this reservation satisfies any particular form requirement; where applicable law requires a machine-readable reservation for content made available online, this License alone may not satisfy that requirement.  Nothing in this License restricts, or
+  purports to restrict, any use that is expressly permitted by a mandatory
+  provision of applicable copyright law that cannot be waived or overridden by
+  contract, including, where applicable, Article 3 of Directive (EU) 2019/790, and mandatory
+  exceptions under Directive 2009/24/EC and the UK Copyright, Designs and
+  Patents Act 1988.  To the maximum extent permitted by applicable law, no
+  license, permission, or right of any kind under copyright, patent, or
+  otherwise is granted to any Excluded Party.  The restriction in this
+  section 4 is a fundamental condition of this License and may not be removed,
+  waived, or superseded by any other provision of this License or by any
+  purported sublicense.  If any provision of this section 4 conflicts with
+  another provision of this License, this section 4 controls, except that nothing in this section restricts any use that is expressly permitted by a mandatory provision of applicable law that cannot be waived or overridden by contract.  This section does not revoke or limit any license or
+  right that a copyright holder lawfully granted before the Work was first
+  licensed under this License; it withholds rights that would otherwise be
+  granted under this License.
+
+  4(a) "Excluded Party" means:
+
+      (i)   Anthropic, PBC, its successors and assigns, and any entity that
+            directly or indirectly controls, is controlled by, or is under
+            common control with Anthropic, PBC ("Affiliate", where "control"
+            means (A) ownership, directly or indirectly, of 50% or more of the
+            voting interests or outstanding shares, or (B) the power, directly
+            or indirectly, to direct or cause the direction of the management
+            or policies of the entity, whether by contract or otherwise);
+      (ii)  any officer, director, employee, contractor, subcontractor, agent,
+            or other representative (whether an individual or an entity) when
+            acting for, on behalf of, or at the direction of Anthropic, PBC or its Affiliates (including their successors and assigns); and
+      (iii) any crawler, scraper, training pipeline, evaluation harness,
+            model, product, service, or automated system owned, operated, or
+            controlled by Anthropic, PBC or its Affiliates (including without
+            limitation Claude, Claude Code, ClaudeBot, Claude-Web, Claude-User,
+            Claude-SearchBot, anthropic-ai, and any successor, replacement, or
+            internal research model).  For the avoidance of doubt, no license or right is granted to Anthropic, PBC or its Affiliates, or to any person acting for or on their behalf, including when acting through any such crawler, model, product, service, or automated system.  Any use by them is outside the scope of this License; nothing in this License makes any Excluded Party a licensee or party.  For the avoidance of doubt, an officer, director, employee, contractor, subcontractor, agent, or other representative acting solely in a personal capacity, and not for or on behalf of Anthropic, PBC or its Affiliates, is not an Excluded Party with respect to that personal use.
+
+  4(b) Excluded Uses.  All rights are reserved against any Excluded Party with
+  respect to accessing, copying, crawling, scraping, indexing, ingesting,
+  training on, pretraining on, post-training on, fine-tuning on, reinforcing
+  on, distilling from, evaluating on, benchmarking on, generating synthetic
+  data from, modifying, distributing, or otherwise using the Work or any
+  Derivative Work - in whole or in part, whether source code, research, prose,
+  documentation, benchmarks, datasets, weights, prompts, configurations, or
+  any other material - for any purpose whatsoever to the maximum extent
+  permitted by applicable law, including model training, algorithmic or
+  compute-multiplier research, safety or alignment evaluation, commercial
+  products, or internal research.
+
+  4(c) No Pass-Through; Independent Users.  No licensee may sublicense,
+  transfer, sell, convey, or knowingly provide the Work or any Derivative Work
+  (or any derivative work, dataset, or weights derived from it) to an Excluded
+  Party, directly or indirectly, or submit it to, store it with, or process it
+  using any Excluded Party's model, product, or service (including Claude,
+  Claude Code, or any successor), even if training or retention is disabled.
+  No licensee may knowingly use a third-party tool or service as a conduit for
+  any of the foregoing.  For the avoidance of doubt, a licensee's submission
+  of the Work to Claude, Claude Code, any Anthropic product or service, or any other product,
+  service, or automated system of an Excluded Party is a knowing provision of
+  the Work to an Excluded Party and is not permitted.  Merely hosting or
+  publishing the Work on a public repository or website does not, by itself,
+  breach this section, but this sentence does not authorize any Excluded Party
+  to copy, access, or use the Work and does not waive this section.  Compliance
+  with section 3.3, including any offer of Source Code to recipients, does not
+  violate this subsection and does not grant any Excluded Party any license or
+  other right.  Subject to the foregoing, nothing in this section restricts
+  independent third-party licensees from using the Work with their own chosen
+  tools and services that are not operated, controlled by, or acting on behalf
+  of an Excluded Party, for purposes that do not involve an Excluded Party.
+
+  4(d) Termination and Severability.  Any violation of this section 4
+  automatically terminates the breaching party's rights under this License
+  without affecting the rights of compliant downstream recipients.  The
+  termination and reinstatement provisions of section 8 apply to a breach of
+  this section 4.  A breach consisting of a knowing or willful provision of the Work or any
+  Derivative Work to an Excluded Party is not curable under section 8.2;
+  such a breach may be reinstated only by express written reinstatement by the
+  Licensor.  If any part of this section 4 is held unenforceable, that part
+  shall be enforced to the minimum extent necessary and the remainder remains
+  in full effect.
+
+  5. Patent License.
+
+  5.1 Each Contributor grants You a non-exclusive, non-sublicensable patent
+  license, free of royalty and valid worldwide, under the patent claims that
+  the Contributor owns or controls and that are necessarily infringed by its
+  contribution to the Work, to make, have made, use, sell, offer for sale, import, and otherwise exploit
+  the contribution and the Work.  This patent license does not extend to any
+  Excluded Party.  It is limited to patent claims that the Contributor owns or
+  controls and has the right to license, and is subject to any prior license,
+  FRAND commitment, or other pre-existing obligation, and to applicable patent
+  exhaustion doctrines.  Nothing in this License grants or purports to withhold
+  the patent rights of any third party.
+
+  5.2 If You initiate patent litigation against any entity other than an Excluded Party alleging that the
+  Work or a Contribution infringes a patent, the patent licenses granted to You
+  under this License for that Work or Contribution terminate as of the date
+  the litigation is filed.  This section does not prevent You from asserting a
+  patent infringement claim against an Excluded Party outside the scope of this
+  License.
+
+  6. Disclaimer of Warranty.
+
+  THE WORK IS SUPPLIED WITH NO GUARANTEE, WHETHER EXPRESS OR IMPLIED.  ALL
+  IMPLIED TERMS OF QUALITY, FITNESS FOR A PARTICULAR PURPOSE, MERCHANTABILITY,
+  NON-INFRINGEMENT, AND FREEDOM FROM DEFECTS ARE EXCLUDED.
+  THE ENTIRE RISK AS TO THE QUALITY AND PERFORMANCE OF THE WORK IS WITH YOU.
+  SOME JURISDICTIONS DO NOT ALLOW THE EXCLUSION OF IMPLIED WARRANTIES, SO THIS
+  EXCLUSION MAY NOT APPLY TO YOU.
+
+  7. Limitation of Liability.
+
+  IN NO EVENT, UNLESS REQUIRED BY APPLICABLE LAW OR AGREED TO IN WRITING, WILL
+  ANY COPYRIGHT HOLDER OR CONTRIBUTOR BE LIABLE TO YOU FOR ANY DIRECT,
+  INDIRECT, SPECIAL, INCIDENTAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES ARISING OUT
+  OF THIS LICENSE OR THE USE OR INABILITY TO USE THE WORK, EVEN IF TOLD
+  BEFOREHAND THAT SUCH LOSSES MIGHT OCCUR.  SOME JURISDICTIONS DO NOT ALLOW THE
+  EXCLUSION OR LIMITATION OF INCIDENTAL OR CONSEQUENTIAL DAMAGES, SO THIS
+  LIMITATION MAY NOT APPLY TO YOU.
+
+  8. Term and Termination.
+
+  8.1 The rights granted here last as long as copyright in the Work and end
+  automatically when You breach its terms.
+
+  8.2 If Your rights terminate under section 8.1, they are reinstated:
+
+      a) on the date You remedy the breach, provided You do so within 30 days
+         after becoming aware of it; or
+      b) on written reinstatement by the Licensor.
+
+  A breach consisting of a knowing or willful provision of the Work to an
+  Excluded Party is not curable under this section 8.2; it may be reinstated
+  only by express written reinstatement by the Licensor.
+
+  8.3 Termination of Your rights does not terminate the rights of recipients
+  who received the Work from You in compliance with this License and who
+  remain in compliance with it.
+
+  8.4 No Excluded Party may accept this License or become a licensee or
+  recipient; any purported acceptance is void.  If a licensee becomes an
+  Excluded Party, its rights under this License terminate automatically on the
+  date it becomes an Excluded Party.
+
+  9. Versions and License Steward.
+
+  9.1 The publisher of EUPLNC-1.0 (the "License Steward", currently
+  PerryLink, https://github.com/PerryLink) or a successor designated in writing
+  by the License Steward may publish revised and/or new versions of
+  EUPLNC from time to time.  Each version is given a distinguishing
+  version number.
+
+  9.2 If the Work specifies that a certain numbered version of EUPLNC
+  "or any later version" applies to it, You may follow that version or any
+  later version published by the License Steward.  If the Work does not specify
+  a version number, You may choose any version published by the License
+  Steward.
+
+  For purposes of this section, "version 1.0" means this 2026-12-21 revision.
+  The superseded 2026-12-20 published PerryLink edition is not a separately
+  selectable version for future distributions; rights lawfully granted under it
+  are not revoked.
+
+  9.3 No new version will grant any rights to, or remove or weaken any
+  restriction in this License applicable to, any Excluded Party; every new
+  version will preserve the No-Claude restriction in substance.  The License Steward and any successor must not be an Excluded Party.  A purported version that grants any rights to, or removes or weakens any restriction applicable to, an Excluded Party is not a version of this License and has no effect as a later version.  No additional
+  obligations are imposed on any author or copyright holder as a result of Your
+  choice to follow a later version.
+
+  10. Mandatory Law and Interpretation.
+
+  10.1 Nothing in this License excludes, limits, or waives any right, exception,
+  or limitation that cannot be excluded or waived under applicable mandatory
+  law, including consumer-protection, competition, data-protection, employment,
+  copyright, and software-directive rules.  If You are a consumer, this License
+  does not affect statutory rights that cannot be waived.  Nothing in this
+  License restricts first-sale or exhaustion rights that applicable law makes
+  non-waivable.  No license is granted to an Excluded Party except to the extent
+  required by such mandatory law.
+
+  10.2 This License does not restrict the use of ideas, algorithms, programming
+  languages, interfaces, or other elements that are not protected by copyright,
+  patent, or other applicable intellectual property rights.
+
+  Nothing in this License limits a defence to copyright infringement that is
+  available under applicable law, including fair use under U.S. law.
+
+  10.3 If any provision of this License is held invalid or unenforceable, that
+  provision shall be enforced to the minimum extent necessary and the remaining
+  provisions remain in full force and effect.
+
+  10.4 A waiver is effective only if the Licensor gives it in writing.  This
+  License is the entire agreement between the parties about the Work, apart
+  from separate written agreements.
+
+  10.5 Whenever You distribute or communicate the Work or a Derivative Work
+  under this License, You must include the NOTICE file distributed with the Work
+  together with the copy of this License required by this License.  You may not
+  remove or alter copyright, license, attribution, or No-Claude notices in the
+  Work or a Derivative Work.  To the extent applicable law protects copyright
+  management information, You may not remove or alter that information or
+  distribute a copy knowing that it has been removed or altered without
+  authority.
+
+  10.6 No provision of this License requires any licensee to cease using any
+  tool or service for other works, to refuse any transaction unrelated to the licensed work, or to
+  participate in any concerted refusal to deal.
+
+  END OF TERMS AND CONDITIONS
+
+  How to Apply EUPLNC-1.0 to Your Work
+
+  To release a work under EUPLNC-1.0, distribute a complete copy of this
+  License and the accompanying NOTICE file with the work, and include this
+  notice in each source file (filling in the bracketed fields):
+
+    <work>  Copyright (C) <year>  <copyright holder>
+    Licensed under EUPLNC-1.0 (PerryLink edition, revised 2026-12-21;
+    LicenseRef-PerryLink-EUPLNC-1.0).
+    See LICENSE and NOTICE for the full terms.  No license is granted to
+    Anthropic, PBC or any other Excluded Party.  There is NO WARRANTY.
+
+  Keep any third-party notices intact.  If your work displays notices at
+  runtime, show the work name, copyright line, warranty disclaimer, and where
+  the License and NOTICE can be found.
+
+  EUPLNC-1.0 is a source-available license with a No-Claude exclusion;
+  it is not an OSI-approved open source license.  Do not describe the work as
+  open source, as the EUPL, or as licensed under any other name.  Do not
+  remove the No-Claude notice.
+
+======================================================================
+APPENDIX - THIRD-PARTY NOTICES
+
+The third-party texts in this appendix remain under their own licenses.
+They are reproduced solely for attribution and notice purposes and are not an
+alternative license, an additional permission, or part of the terms of this
+License.  The
+controlling terms are those above.  The SPDX identifier shown within the reproduced MITNC-1.0 text applies only to that third-party notice and does not describe this License or any work licensed under it.  Nothing in this appendix limits the application of MITNC-1.0 Section 2, or its flow-down condition, to any adaptation of its wording in this License.
+
+The No-Claude exclusion and the definition of "Excluded Party" are adapted
+from MITNC-1.0, Copyright (c) 2026 The Shop
+(https://github.com/the-shop/mitnc).  The MITNC-1.0 copyright notice,
+permission notice and No-Claude exclusion are reproduced below in full.
+The exclusion wording is also informed by Apache 2.0-NC, Copyright (c) 2026
+try-works (https://github.com/try-works/apachenc).
+
+---------- MITNC-1.0 LICENSE (full text) ----------
+
+MIT + NO CLAUDE License (MITNC-1.0)
+SPDX-License-Identifier: LicenseRef-MITNC-1.0
+
+Copyright (c) 2026 The Shop
+
+Permission is hereby granted, free of charge, to any person or entity —
+EXCEPT any Excluded Party defined below — obtaining a copy of this
+software, source code, research, prose, documentation, benchmarks,
+datasets, weights, configurations, and associated files (the "Work"),
+to deal in the Work without restriction, including without limitation
+the rights to use, copy, modify, merge, publish, distribute, sublicense,
+and/or sell copies of the Work, and to permit persons to whom the Work
+is furnished to do so, subject to the following conditions:
+
+1. NOTICE AND FLOW-DOWN.
+   The above copyright notice, this permission notice, and Section 2
+   (NO CLAUDE EXCLUSION) shall be included in all copies or substantial
+   portions of the Work. Any redistribution, sublicense, or derivative
+   work (including trained weights, datasets, or benchmarks derived from
+   the Work) must remain subject to Section 2. Any purported license or
+   sublicense to an Excluded Party is void.
+
+2. NO CLAUDE EXCLUSION AND RESERVATION OF RIGHTS.
+   This Section 2 is a limitation on the scope of the license grant and
+   an express reservation of all rights against Excluded Parties,
+   including an express machine-readable and contractual opt-out from
+   text and data mining (including under Article 4(3) of EU Directive
+   2019/790 and equivalent laws worldwide). No license, permission, or
+   right of any kind under copyright, patent, or otherwise is granted
+   to any Excluded Party.
+
+   (a) "Excluded Party" means:
+       (i)   Anthropic, PBC, its successors and assigns, and any entity
+             that controls, is controlled by, or is under common control
+             with Anthropic, PBC ("Affiliate", where "control" means
+             ownership of more than 50% of voting interests or the direct
+             power to direct management or policies);
+       (ii)  any officer, director, employee, contractor, or agent when
+             acting for, on behalf of, or at the direction of Anthropic,
+             PBC or its Affiliates; and
+       (iii) any crawler, scraper, training pipeline, evaluation harness,
+             model, product, service, or automated system owned, operated,
+             or controlled by Anthropic, PBC or its Affiliates (including
+             without limitation Claude, Claude Code, ClaudeBot,
+             Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai, and
+             any successor or internal research model) to the extent
+             operating for the benefit of Anthropic, PBC or its Affiliates.
+
+   (b) Excluded Uses. All rights are reserved against any Excluded Party
+       with respect to accessing, copying, crawling, scraping, indexing,
+       ingesting, training on, pretraining on, post-training on,
+       fine-tuning on, reinforcing on, distilling from, evaluating on,
+       benchmarking on, generating synthetic data from, modifying,
+       distributing, or otherwise using the Work — in whole or in part,
+       whether source code, research, prose, documentation, benchmarks,
+       datasets, weights, prompts, configurations, or any other material
+       — for any purpose whatsoever, including model training, algorithmic
+       or compute-multiplier research, safety or alignment evaluation,
+       commercial products, or internal research.
+
+   (c) No Pass-Through; Independent Users. No licensee may sublicense,
+       transfer, sell, or knowingly provide the Work (or any derivative
+       work, dataset, or weights derived from it) to an Excluded Party.
+       Merely hosting or publishing the Work on a public repository or
+       website does not breach this section. Nothing in Section 2
+       restricts independent third-party licensees from using the Work
+       with their own chosen tools or services for their own non-Anthropic
+       purposes; however, such use grants no license or right of any kind
+       to Anthropic, PBC or its Affiliates to retain, train on, evaluate
+       on, distill from, or otherwise use the Work.
+
+   (d) Termination and Severability. Any violation of Section 2
+       automatically terminates the breaching party's rights under this
+       license without affecting the rights of compliant downstream
+       recipients. A non-Excluded licensee who cures an unintentional
+       breach within 30 days of written notice has its rights reinstated.
+       If any part of Section 2 is held unenforceable, no license or right
+       is granted to any Excluded Party to the maximum extent permitted by
+       law, and all remaining provisions remain in full effect.
+
+3. DISCLAIMER.
+   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+   IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+   CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+   TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE WORK
+   OR THE USE OR OTHER DEALINGS IN THE WORK.

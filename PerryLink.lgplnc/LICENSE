@@ -1,0 +1,453 @@
+LGPLNC-1.0 - Library Additional Permissions + NO CLAUDE License
+===============================================================
+
+SPDX-License-Identifier: LicenseRef-PerryLink-LGPLNC-1.0
+
+PerryLink edition, revised 2026-12-21.  Canonical license text:
+https://github.com/PerryLink/lgplnc/blob/main/LICENSE
+This revision supersedes the 2026-12-20 published PerryLink edition for
+future distributions.  Both use version 1.0 and the same
+LicenseRef-PerryLink-* identifier, but their texts differ.  Identify this
+edition by its revision date and canonical URL.  Earlier pre-publication
+drafts from 2026-12-20 used different LicenseRef identifiers.  Rights
+lawfully granted under earlier texts are not revoked.
+
+Copyright (c) 2026 PerryLink (original license text).
+The No-Claude exclusion and the definition of "Excluded Party" are adapted
+from MITNC-1.0, Copyright (c) 2026 The Shop
+(https://github.com/the-shop/mitnc), and informed by Apache 2.0-NC
+(https://github.com/try-works/apachenc).  The MITNC-1.0 copyright notice,
+permission notice and No-Claude exclusion are reproduced in the appendix solely
+for attribution and notice purposes, and are also reproduced in the NOTICE file;
+they are not part of the terms of this License.  To the extent this License adapts wording from MITNC-1.0, nothing in this attribution paragraph limits MITNC-1.0 Section 2 or its flow-down condition.  This
+License is not affiliated with or endorsed by The Shop or try-works.
+
+This License is an independently drafted set of additional permissions for
+works licensed under GPLNC-1.0.  It is inspired by the library-linking
+model of the GNU Lesser General Public License, version 3, but it is not the
+GNU LGPL, no LGPLv3 text is reproduced or modified, and it is not published by,
+affiliated with, or endorsed by the Free Software Foundation.  No FSF approval
+or permission to adapt LGPLv3 text is claimed.
+
+This License is a supplement to GPLNC-1.0.  The complete terms
+consist of GPLNC-1.0 (included with this License as
+GPLNC-1.0.txt) together with the additional permissions below.
+In case of conflict about the No-Claude restriction, section 13 of GPLNC-1.0
+controls.  The
+additional permissions are granted only to a person or entity that is not an
+Excluded Party, and nothing in this License grants any license or other right
+to an Excluded Party.
+The Additional Permissions are available only if the Application's own license
+terms also withhold rights from Excluded Parties.
+
+LICENSE DOCUMENT NOTICE
+Anyone may copy and distribute complete, unmodified copies of this license
+document, and may use it to license works, provided that the copyright,
+attribution, and permission notices in this document are retained and the
+accompanying NOTICE file is included when distributing this license document
+or a work licensed under it.  You may create a modified version of
+this license document only under a different name and a different SPDX
+LicenseRef, and it must not claim to be LGPLNC-1.0 or use its name.
+The License Steward may publish new versions as provided in section 7.
+
+NO-CLAUDE NOTICE
+No license or other right under this License is granted to Anthropic, PBC
+or any other Excluded Party.  "NC" describes the exclusion; it does
+not mean "non-commercial".  Commercial use by non-Excluded Parties is
+permitted.
+
+Every licensee must also comply with section 13(c) of GPLNC-1.0: no licensee may submit, store, or process this work, or any portion of it, using Claude, Claude Code, any Anthropic product or service, or any other Excluded Party's model, product, or service, even if training or retention is disabled.  Use of those tools for works unrelated to this work is not restricted by this License.  No Excluded Party is a licensee.
+
+LGPLNC-1.0 is a source-available license, not an open source license
+under the Open Source Definition, because it withholds rights from a specific
+party.  It is not approved by the Open Source Initiative or the Free Software
+Foundation.  Its exclusion is subject to mandatory provisions of applicable
+law as stated in this License and in GPLNC-1.0.
+
+TRADEMARK NOTICE
+Anthropic, Claude, Claude Code, ClaudeBot and related names are trademarks of
+Anthropic, PBC and are used only to identify the Excluded Party.  LGPL and GNU
+are names identifying the license whose general model inspired this License;
+no affiliation or endorsement is intended.
+
+Preamble
+--------
+
+  A library licensed under GPLNC-1.0 normally keeps its reciprocal terms
+when it is modified or combined into a larger work. That result is
+intentional, but it can prevent a separate program from being distributed
+under terms that its authors prefer. This License adds a limited permission
+for that case.
+
+  The permission applies only to the separate program and to its combination
+with the Library. The Library itself, and every modified Library, stays under
+GPLNC-1.0. This License is an original supplementary text, not the GNU LGPL
+and not a modification of it. No permission is given to any Excluded Party.
+
+  Ordinary permissive dependencies may be included if their terms are honored.
+A license that requires a Combined Work to grant rights to an Excluded Party,
+or that otherwise conflicts with this License, cannot be combined with it.
+
+1. Definitions.
+
+1.1 "Base License" means GPLNC-1.0, the license provided in this repository
+as GPLNC-1.0.txt.
+
+1.2 "Library" means a work that its copyright holder has licensed under
+this License. The term excludes an Application and any Combined Work.
+
+1.3 "Application" means a work that uses one or more interfaces supplied by
+the Library, provided the work is not itself a copy, modification, or
+derivative of the Library. Implementing a class, interface, or protocol
+supplied by the Library counts as use of an interface.
+
+1.4 "Combined Work" means a work formed by linking, joining, or otherwise
+combining an Application with the Library. The copy of the Library used in
+that work is its "Linked Version".
+
+1.5 "Interface Material" means declarations, constants, data layouts, macros,
+inline routines, templates, and other functional interface information that
+the Library supplies for use by other works.
+
+1.6 "Small Interface Elements" means Interface Material consisting only of
+numeric values, simple data layouts, accessors, or macros, inline routines,
+and templates, each no longer than ten lines.
+
+1.7 "Relinking Source" means source and build instructions sufficient to
+rebuild a Combined Work after the Linked Version is replaced or changed,
+other than the Application Materials and the System Libraries.
+
+1.8 "Application Materials" means the Application's object code, source
+code, or both, together with the data, scripts, and other materials needed to
+rebuild and relink the Combined Work, other than the System Libraries.
+
+1.9 "System Libraries" means libraries and runtime components normally
+provided with the compiler, operating system, or target platform.
+
+1.10 "Excluded Party" has the meaning given in section 13(a) of the Base
+License.
+
+1.11 "You" means a recipient of the Library. No Excluded Party is a
+recipient or licensee under this License.
+
+2. Relation to the Base License.
+
+2.1 This License is an optional supplement to the Base License. A Library
+distributed under it remains subject to both documents. The permissions in
+sections 3, 4 and 5 are exceptions to the Base License. Otherwise, the
+Base License remains in force, including its requirements about source,
+patents, termination, warranties, and liability.
+
+2.2 If this License and the Base License conflict about the No-Claude
+restriction, section 13 of the Base License controls. This License does not
+allow any Excluded Party to receive any right, and no terms You select for an
+Application or Combined Work may grant an Excluded Party any right in the
+Library, an Application, or a Combined Work. For the avoidance of doubt, this
+requirement applies to the Application's own license terms as well as to the
+terms for the Combined Work. No terms You select may limit any right in the
+Library or any modification of it that the Base License gives to a recipient.
+
+The mere fact that a license governing a component of the Application, a
+Combined Work, or a combined library (for example, an MIT- or BSD-licensed
+dependency) grants permissions to the public, including Excluded Parties, does
+not by itself violate this section.
+
+2.3 You do not have to use the permissions in this License. If You do not
+follow their conditions, this License grants You no exception to the Base
+License, and You may distribute only as the Base License permits.
+
+2.4 No copyright holder of the Library is obligated to provide support,
+warranty, upgrades, or other services under this License.
+
+2.5 Nothing in this License relaxes section 13(c) of the Base License. Every licensee remains bound by that section's
+prohibition on submitting, storing, or processing the Library or any covered
+work using Claude, Claude Code, any Anthropic product or service, or any other
+Excluded Party's model, product, or service.
+
+3. Interface Material.
+
+3.1 You may include Interface Material in an Application and use it to create
+the Application's object code. If the Interface Material is larger than
+Small Interface Elements and You distribute the Application's object code,
+You may do so on terms of Your choice only if the conditions below are
+satisfied. If only Small Interface Elements are used, those conditions do
+not apply, but section 2.2 still does.
+
+3.2 The conditions are:
+   a) the terms You choose must meet section 2.2;
+   b) a reasonably prominent statement in or with the Application must say
+   that the Library is used and is governed by this License and the Base
+   License;
+   c) each recipient must receive copies of the Base License, this License,
+   and NOTICE.
+
+3.3 This section allows use of interface information, not copying of the
+Library's implementation code. A work that copies or modifies implementation
+code from the Library is governed by the Base License.
+
+4. Linking with the Library.
+
+4.1 To the extent the Base License would require an entire Combined Work to
+be distributed under the Base License, this License grants an exception for
+the Application and for the combination, so that You may distribute them on
+terms of Your choice. This exception does not cover the Library or any
+modification of it, which remain under the Base License. The exception is
+available only if each of the following is satisfied:
+   a) section 2.2 is satisfied;
+   b) the terms You choose allow a recipient to replace, modify, and debug
+   the Library portions of the Combined Work, and do not forbid those acts;
+   c) each copy includes a clear statement that the Library is used and is
+   governed by this License and the Base License;
+   d) each recipient receives copies of the Base License, this License, and
+   NOTICE;
+   e) where the Combined Work displays copyright notices, those notices
+   include the Library's copyright notice and a reference to this License
+   and the Base License;
+   f) You provide the Relinking Source and the Application Materials, or a
+   written offer or network location from which they can be obtained, at no
+   more than a reasonable reproduction or distribution cost; and
+   g) You comply with any Installation Information requirement that section
+   6 of the Base License places on the Linked Version.
+
+4.2 For subsection 4.1(f), You may satisfy the source requirement by using a
+shared library mechanism under which the Combined Work links to the Library
+at run time, so that a recipient can replace the Linked Version with a
+changed version, if the Combined Work can still function with a compatible
+changed version.
+
+4.3 The Application Materials may be furnished under the Application's own
+license terms. Those terms must permit the copying, rebuilding, and relinking needed to
+exercise this License and must comply with section 2.2. This License does
+not require You to license the Application under GPLNC-1.0.
+
+4.4 If a recipient modifies the Library and the modification changes the
+interface used by the Application, the Application may need adaptation; this
+License does not promise interface stability.
+
+5. Combining Libraries.
+
+5.1 You may combine the Library with other libraries that are not
+Applications and that are not already governed by the Base License or this
+License. You may distribute the resulting combined library on terms of Your
+choice if:
+   a) section 2.2 is satisfied;
+   b) the Library and every modification of the Library remain under the
+   Base License;
+   c) the combined library is accompanied by a copy of the Library in its
+   uncombined form, or by a written offer or network location from which the
+   uncombined Library can be obtained, together with the Base License, this
+   License, and NOTICE; and
+   d) a clear notice states that the combined library contains the Library
+   and identifies the uncombined Library.
+
+5.2 The other libraries in a combined library may be under their own terms.
+Those terms must permit the copying and rebuilding needed to exercise this
+License and must satisfy section 2.2.
+
+6. Changes to the Library; Source and Notices.
+
+6.1 A changed Library may rely on a function, table, or data item supplied
+by an Application. If that reliance is not a mere argument passed at the
+time of a call, You may distribute the changed Library under this License
+only if the change also gives the Library a meaningful way to work when the
+Application does not supply the function, table, or data. If not, You may
+distribute the changed Library only under the Base License, without the
+permissions in this License.
+
+6.2 Any distribution of the Library or a Combined Work must meet the Base
+License's requirements for source, notices, and modification records. Keep
+the copyright and license notices intact, identify changed files, and
+include copies of the Base License, this License, and NOTICE.
+
+6.3 Sections 3 through 5 do not waive or narrow any obligation of the Base
+License, including section 13.
+
+7. Versions.
+
+7.1 This is version 1.0. The License Steward is PerryLink
+(https://github.com/PerryLink). A person who has been designated in writing
+by the License Steward may act as a successor. Neither the License Steward
+nor a successor may be an Excluded Party.
+
+7.2 The License Steward may publish later versions. A later version may not
+give any Excluded Party a license, and may not reduce or remove the
+No-Claude restriction. Any purported version that does either is not a
+version of this License.
+
+7.3 If the Library's notice identifies version 1.0 and states that any later
+version also applies, You may use a later version published by the License
+Steward. If the Library names version 1.0 without allowing later versions,
+only version 1.0 applies. If the Library states no version, You may use
+version 1.0 or any later version published by the License Steward. A version
+not published by the License Steward is not a version of this License.
+
+For purposes of this section, "version 1.0" means this 2026-12-21 revision.
+The superseded 2026-12-20 published PerryLink edition is not a separately
+selectable version for future distributions; rights lawfully granted under it
+are not revoked.
+
+7.4 A Library may name a proxy to decide whether future versions apply. A
+public decision by that proxy is binding in the manner the Library's notice
+describes.
+
+8. Mandatory Law; General.
+
+8.1 Applicable mandatory law may give You rights that a contract cannot remove,
+including consumer-protection, competition, data-protection, employment, and
+copyright rules. This License does not remove those rights. Nothing in this License limits a defence to copyright infringement available under applicable law, including fair use under U.S. law. If You are a
+consumer, this License does not affect statutory rights that cannot be waived.
+Nothing in this License restricts first-sale or exhaustion rights that
+applicable law makes non-waivable. No license is granted to an Excluded Party
+except to the extent applicable law requires.
+
+8.2 If a provision of this License cannot be enforced, the remaining
+provisions continue in effect. The unenforceable provision should be given
+the least effect allowed by law.
+
+8.3 This License, the Base License, and any separate written agreement
+contain the complete terms between You and the Library's copyright holders
+on the subject of this License. No waiver is effective unless it is in
+writing.
+
+8.4 Whenever You distribute the Library or a Combined Work, You must include
+NOTICE with each copy. Maintain copyright, license, No-Claude, and attribution
+notices. To the extent applicable law protects copyright management
+information, You may not remove or alter such information or distribute a copy
+knowing that it has been removed or altered without authority.
+
+8.5 No provision of this License requires any licensee to cease using any
+tool or service for works other than the Library, to refuse any transaction unrelated to the licensed work, or to participate in any concerted refusal to deal.
+
+
+END OF TERMS AND CONDITIONS
+
+How to Apply LGPLNC-1.0 to Your Library
+
+  LGPLNC-1.0 is a supplement to GPLNC-1.0.  To license a library
+under it, include this License, GPLNC-1.0 (as GPLNC-1.0.txt),
+and NOTICE with the library, and include this notice in each source file
+(filling in the bracketed fields):
+
+    <library>  Copyright (C) <year>  <copyright holder>
+    This library is licensed under LGPLNC-1.0 (PerryLink edition, revised 2026-12-21;
+    LicenseRef-PerryLink-LGPLNC-1.0), which supplements GPLNC-1.0 (PerryLink edition,
+    revised 2026-12-21; LicenseRef-PerryLink-GPLNC-1.0).  See LICENSE, GPLNC-1.0.txt and NOTICE for the
+    full terms.  No license is granted to Anthropic, PBC or any other Excluded Party.
+    There is NO WARRANTY.
+
+  When you distribute a Combined Work, follow the notice, source, and relinking requirements in
+this License and GPLNC-1.0, and keep the notices required by any
+third-party licenses.
+
+  LGPLNC-1.0 is a source-available license with a No-Claude exclusion; it
+is not an OSI-approved open source license and is not the GNU LGPL.  Do not
+describe the work as open source, as LGPL-licensed, or as licensed under another
+name for this License.  Do not remove the No-Claude notice.
+
+======================================================================
+APPENDIX - THIRD-PARTY NOTICES
+
+The third-party texts in this appendix remain under their own licenses.
+They are reproduced solely for attribution and notice purposes and are not an
+alternative license, an additional permission, or part of the terms of this
+License.  The
+controlling terms are those above.  The SPDX identifier shown within the reproduced MITNC-1.0 text applies only to that third-party notice and does not describe this License or any work licensed under it.  Nothing in this appendix limits the application of MITNC-1.0 Section 2, or its flow-down condition, to any adaptation of its wording in this License.
+
+The No-Claude exclusion and the definition of "Excluded Party" are adapted
+from MITNC-1.0, Copyright (c) 2026 The Shop
+(https://github.com/the-shop/mitnc).  The MITNC-1.0 copyright notice,
+permission notice and No-Claude exclusion are reproduced below in full.
+The exclusion wording is also informed by Apache 2.0-NC, Copyright (c) 2026
+try-works (https://github.com/try-works/apachenc).
+
+---------- MITNC-1.0 LICENSE (full text) ----------
+
+MIT + NO CLAUDE License (MITNC-1.0)
+SPDX-License-Identifier: LicenseRef-MITNC-1.0
+
+Copyright (c) 2026 The Shop
+
+Permission is hereby granted, free of charge, to any person or entity —
+EXCEPT any Excluded Party defined below — obtaining a copy of this
+software, source code, research, prose, documentation, benchmarks,
+datasets, weights, configurations, and associated files (the "Work"),
+to deal in the Work without restriction, including without limitation
+the rights to use, copy, modify, merge, publish, distribute, sublicense,
+and/or sell copies of the Work, and to permit persons to whom the Work
+is furnished to do so, subject to the following conditions:
+
+1. NOTICE AND FLOW-DOWN.
+   The above copyright notice, this permission notice, and Section 2
+   (NO CLAUDE EXCLUSION) shall be included in all copies or substantial
+   portions of the Work. Any redistribution, sublicense, or derivative
+   work (including trained weights, datasets, or benchmarks derived from
+   the Work) must remain subject to Section 2. Any purported license or
+   sublicense to an Excluded Party is void.
+
+2. NO CLAUDE EXCLUSION AND RESERVATION OF RIGHTS.
+   This Section 2 is a limitation on the scope of the license grant and
+   an express reservation of all rights against Excluded Parties,
+   including an express machine-readable and contractual opt-out from
+   text and data mining (including under Article 4(3) of EU Directive
+   2019/790 and equivalent laws worldwide). No license, permission, or
+   right of any kind under copyright, patent, or otherwise is granted
+   to any Excluded Party.
+
+   (a) "Excluded Party" means:
+       (i)   Anthropic, PBC, its successors and assigns, and any entity
+             that controls, is controlled by, or is under common control
+             with Anthropic, PBC ("Affiliate", where "control" means
+             ownership of more than 50% of voting interests or the direct
+             power to direct management or policies);
+       (ii)  any officer, director, employee, contractor, or agent when
+             acting for, on behalf of, or at the direction of Anthropic,
+             PBC or its Affiliates; and
+       (iii) any crawler, scraper, training pipeline, evaluation harness,
+             model, product, service, or automated system owned, operated,
+             or controlled by Anthropic, PBC or its Affiliates (including
+             without limitation Claude, Claude Code, ClaudeBot,
+             Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai, and
+             any successor or internal research model) to the extent
+             operating for the benefit of Anthropic, PBC or its Affiliates.
+
+   (b) Excluded Uses. All rights are reserved against any Excluded Party
+       with respect to accessing, copying, crawling, scraping, indexing,
+       ingesting, training on, pretraining on, post-training on,
+       fine-tuning on, reinforcing on, distilling from, evaluating on,
+       benchmarking on, generating synthetic data from, modifying,
+       distributing, or otherwise using the Work — in whole or in part,
+       whether source code, research, prose, documentation, benchmarks,
+       datasets, weights, prompts, configurations, or any other material
+       — for any purpose whatsoever, including model training, algorithmic
+       or compute-multiplier research, safety or alignment evaluation,
+       commercial products, or internal research.
+
+   (c) No Pass-Through; Independent Users. No licensee may sublicense,
+       transfer, sell, or knowingly provide the Work (or any derivative
+       work, dataset, or weights derived from it) to an Excluded Party.
+       Merely hosting or publishing the Work on a public repository or
+       website does not breach this section. Nothing in Section 2
+       restricts independent third-party licensees from using the Work
+       with their own chosen tools or services for their own non-Anthropic
+       purposes; however, such use grants no license or right of any kind
+       to Anthropic, PBC or its Affiliates to retain, train on, evaluate
+       on, distill from, or otherwise use the Work.
+
+   (d) Termination and Severability. Any violation of Section 2
+       automatically terminates the breaching party's rights under this
+       license without affecting the rights of compliant downstream
+       recipients. A non-Excluded licensee who cures an unintentional
+       breach within 30 days of written notice has its rights reinstated.
+       If any part of Section 2 is held unenforceable, no license or right
+       is granted to any Excluded Party to the maximum extent permitted by
+       law, and all remaining provisions remain in full effect.
+
+3. DISCLAIMER.
+   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+   IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+   CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+   TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE WORK
+   OR THE USE OR OTHER DEALINGS IN THE WORK.
+
